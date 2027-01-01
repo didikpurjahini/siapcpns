@@ -1,0 +1,35 @@
+Kompas berhubungan dengan arah seperti termometer dengan …|Suhu|Udara|Cuaca|Panas matahari|Angin|Hubungannya adalah alat ukur dan besaran yang ditunjukkan.
+Editor berhubungan dengan naskah seperti kurator seni dengan …|Karya seni|Panggung|Pena|Penerbit|Tiket|Keduanya menyeleksi atau mengelola objek dalam bidangnya.
+Benih menjadi pohon seperti ulat menjadi …|Kupu-kupu|Daun|Telur|Ranting|Bunga|Pasangan menunjukkan tahap awal dan bentuk dewasa setelah perkembangan.
+Bab merupakan bagian buku seperti bait merupakan bagian …|Puisi|Kata|Huruf|Nada|Kamus|Buku tersusun atas bab, sedangkan puisi dapat tersusun atas bait.
+Lapar diatasi dengan makan seperti haus diatasi dengan …|Minum|Berlari|Tidur|Membaca|Mandi|Tindakan kedua memenuhi kebutuhan pertama.
+Semua analis mengikuti pelatihan. Sebagian pegawai adalah analis. Kesimpulan yang pasti benar adalah …|Sebagian pegawai mengikuti pelatihan|Semua pegawai analis|Semua peserta pelatihan analis|Tidak ada pegawai ikut pelatihan|Semua pegawai ikut pelatihan|Pegawai yang merupakan analis pasti ikut pelatihan.
+Jika server mati, layanan terhenti. Layanan tidak terhenti. Berdasarkan premis tersebut …|Server tidak mati|Server mati|Server baru diganti|Tidak ada pengguna|Layanan sedang diperbaiki|Penolakan akibat meniadakan kondisi penyebab yang dinyatakan cukup.
+Tidak ada kendaraan dinas yang dijual. Semua mobil biru di garasi adalah kendaraan dinas. Maka …|Tidak ada mobil biru di garasi yang dijual|Semua mobil dijual|Semua kendaraan dinas biru|Ada mobil biru di garasi yang dijual|Garasi kosong|Larangan penjualan berlaku pada semua anggota kelompok kendaraan dinas.
+Rani lebih cepat dari Budi. Sari lebih lambat dari Budi tetapi lebih cepat dari Tono. Siapa tercepat kedua?|Budi|Rani|Sari|Tono|Tidak dapat ditentukan|Urutan kecepatannya Rani, Budi, Sari, Tono.
+Empat orang antre. D tepat di belakang A. C paling belakang. B mendahului A. Siapa di urutan ketiga?|D|A|B|C|Tidak pasti|Hanya urutan B, A, D, C yang memenuhi semua syarat.
+Kelas X sebelum Y, Z sesudah Y, W sesudah X tetapi sebelum Y. Kelas kedua adalah …|W|X|Y|Z|Tidak pasti|Urutan tunggal adalah X, W, Y, Z.
+Jika laporan disetujui maka dana cair. Dana cair. Apa yang pasti tentang persetujuan laporan dari dua premis itu saja?|Belum dapat disimpulkan|Pasti disetujui|Pasti ditolak|Sedang dikoreksi|Belum diajukan|Premis tidak menyatakan bahwa persetujuan adalah satu-satunya sebab pencairan.
+Lanjutkan pola 3, 7, 15, 31, …|63|47|61|62|64|Setiap suku dikalikan dua lalu ditambah satu.
+Lanjutkan pola 81, 27, 9, 3, …|1|0|2|6|−3|Setiap suku dibagi tiga.
+Lanjutkan pola 2, 5, 10, 17, 26, …|37|35|36|38|39|Selisihnya bilangan ganjil berurutan 3, 5, 7, 9, 11.
+Lanjutkan pola 4, 12, 6, 18, 9, …|27|12|15|21|36|Operasi bergantian kali tiga dan bagi dua.
+Lanjutkan pola 1, 1, 2, 3, 5, 8, …|13|10|11|12|15|Jumlahkan dua suku terakhir, 5 + 8.
+Berapakah 18% dari 450?|81|72|80|84|90|450 × 18 ÷ 100 = 81.
+Hasil 3/4 + 2/3 adalah …|17/12|5/7|13/12|7/12|11/12|Samakan penyebut menjadi 12, lalu jumlahkan 9 dan 8.
+Harga Rp200.000 didiskon 20%, lalu 10% dari harga baru. Harga akhir?|Rp144.000|Rp140.000|Rp150.000|Rp160.000|Rp170.000|200.000 × 0,8 × 0,9 = 144.000.
+Enam pekerja menyelesaikan proyek dalam 12 hari. Dengan produktivitas sama, sembilan pekerja perlu …|8 hari|6 hari|9 hari|15 hari|18 hari|Beban kerja 72 orang-hari dibagi 9.
+Perbandingan A dan B adalah 3 banding 5. Jika jumlahnya 96, berapa B?|60|36|48|56|64|Lima dari delapan bagian dikalikan 96.
+Rata-rata empat nilai adalah 78. Jika nilai kelima 88, rata-rata baru adalah …|80|79|81|82|83|Jumlah baru 312 + 88 = 400, dibagi 5.
+Kereta menempuh 150 km dalam 2 jam 30 menit. Kecepatan rata-ratanya …|60 km/jam|50 km/jam|55 km/jam|65 km/jam|75 km/jam|150 dibagi 2,5 jam.
+Jika 3x − 7 = 20, nilai 2x + 1 adalah …|19|9|15|17|21|3x = 27 sehingga x = 9.
+Berapa hasil √144 + 3² × 2?|30|42|24|36|18|Hitung akar dan pangkat dahulu, lalu 12 + 9 × 2.
+Luas persegi panjang 96 cm² dengan panjang 12 cm. Kelilingnya …|40 cm|20 cm|32 cm|44 cm|48 cm|Lebar 8 cm sehingga keliling 2 × (12 + 8).
+Dua keran mengisi tangki dalam 6 dan 3 jam jika bekerja sendiri. Bersama-sama perlu …|2 jam|1 jam|3 jam|4 jam|4,5 jam|Laju gabungan 1/6 + 1/3 = 1/2 tangki per jam.
+Nilai naik dari 80 menjadi 100. Persentase kenaikannya …|25%|20%|15%|30%|22%|Selisih 20 dibagi nilai awal 80 lalu dikali 100%.
+Pada peta skala 1 banding 250.000, panjang 4 cm mewakili …|10 km|1 km|2,5 km|25 km|100 km|4 × 250.000 cm = 1.000.000 cm atau 10 km.
+Jika P = 5/8 dan Q = 0,62 maka …|P > Q|P = Q|P < Q|P = 2Q|P + Q = 1|5/8 = 0,625 lebih besar dari 0,620.
+Lanjutkan rotasi berikut. ↑  →  ↓  ←  …|↑|→|↓|←|↗|Panah berputar searah jarum jam 90° setiap langkah.
+Jika ○ ● ○ berubah menjadi ● ○ ● dengan membalik warna, maka ■ □ □ menjadi …|□ ■ ■|■ □ ■|□ □ ■|■ ■ □|□ □ □|Setiap bentuk kosong menjadi penuh dan sebaliknya.
+Bagaimana bayangan cermin vertikal di sebelah kanan dari ▲ ○ ■ ?|■ ○ ▲|▲ ■ ○|○ ▲ ■|▼ ○ ■|■ ○ ▼|Cermin kiri-kanan membalik urutan dan mempertahankan arah atas segitiga.
+Lanjutkan pola ●□□, □●□, □□●, ●□□, …|□●□|●□□|□□●|●●□|□□□|Titik bergerak satu posisi ke kanan dan kembali ke awal setelah posisi ketiga.

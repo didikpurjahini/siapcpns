@@ -96,3 +96,5 @@ nav.wrap{height:auto;padding:12px 0;flex-wrap:wrap}
 .hero select{max-width:100%}
 }
 #prompt, .review-prompt {white-space:pre-line;line-height:1.65}
+#prompt.long-prompt{font-size:clamp(16px,1.45vw,18px);font-weight:600;letter-spacing:normal;line-height:1.55;white-space:pre-wrap;margin:20px 0}
+#prompt,.review-prompt{white-space:pre-wrap}

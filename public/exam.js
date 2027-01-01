@@ -25,6 +25,7 @@ function show(i) {
     el('topic').textContent = question.section;
     el('counter').textContent = 'Soal ' + (i+1) + ' dari 110';
     el('prompt').textContent = question.prompt;
+    el('prompt').classList.toggle('long-prompt', question.prompt.length > 195);
     el('choices').replaceChildren();
     question.choices.forEach((text, n) => {
         const label = document.createElement('label');

@@ -90,3 +90,36 @@ foreach ($ids as $id) {
     $grade = Exam::grade(['questions'=>$items, 'answers'=>$answers]);
     check($grade['scores']===['TWK'=>150,'TIU'=>175,'TKP'=>225], "bobot dan skor paket ID $id");
 }
+
+$advanced = require database_path('migrations/2027_01_01_000003_import_advanced_skd.php');
+$custom2 = DB::table('packages')->insertGetId(['name'=>'Paket 07 · SKD Lanjutan 2026/2027','published'=>false]);
+$last = json_decode(file_get_contents(resource_path('soal/seri-b/16.json')), true);
+$dup = DB::table('questions')->insertGetId([
+    'package_id'=>$custom2, 'section'=>'TKP', 'choices'=>json_encode(array_slice($last['TKP'][44],1,5)),
+    'prompt'=>"  ".mb_strtoupper($last['TKP'][44][0])."!!", 'reason'=>'Pengujian benturan',
+]);
+$rejected = false;
+try {
+    $advanced->up();
+} catch (RuntimeException $exception) {
+    $rejected = str_contains($exception->getMessage(), "sama dengan ID $dup");
+}
+check($rejected && DB::table('questions')->count() === 661 && DB::table('packages')->where('id','>',$custom2)->count() === 0, 'duplikat di akhir membatalkan seluruh impor');
+DB::table('questions')->where('id',$dup)->delete();
+$advanced->up();
+$advancedIds = DB::table('packages')->where('id','>',$custom2)->where('published',true)->pluck('id');
+check($advancedIds->count()===10 && !DB::table('packages')->find($custom2)->published, 'sepuluh paket lanjutan dan draf tetap terpisah');
+check(DB::table('questions')->distinct()->count('prompt')===1760, '1.760 teks pertanyaan berbeda');
+foreach ($advancedIds as $id) {
+    $exam = ['questions'=>Exam::questions($id),'answers'=>[]];
+    foreach ($exam['questions'] as $index=>$item) {
+        $exam['answers'][$index] = array_search(5,$item['points'],true);
+        $points = $item['points'];
+        sort($points);
+        if ($points !== ($item['section']==='TKP' ? [1,2,3,4,5] : [0,0,0,0,5])) {
+            throw new RuntimeException("Bobot paket $id tidak valid");
+        }
+    }
+    check(count($exam['questions'])===110 && Exam::grade($exam)['total']===550, "paket lanjutan ID $id");
+}
+check(DB::table('attempts')->count()===$before && DB::table('users')->count()===2, 'impor lanjutan menjaga riwayat dan akun');

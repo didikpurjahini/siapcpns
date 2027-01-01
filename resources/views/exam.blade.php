@@ -29,5 +29,5 @@ const exam = {{ Js::from($exam) }};
 const saveUrl = {{ Js::from(route('save')) }};
 const resultUrl = {{ Js::from(route('result')) }};
 </script>
-<script src="{{ asset('exam.js') }}"></script>
+<script src="{{ asset('exam.js').'?v=3' }}"></script>
 @endsection

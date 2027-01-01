@@ -97,3 +97,26 @@ php artisan view:clear
 Perintah migrasi menambahkan paket aktif sekali melalui transaksi. Jika ada nama yang sama, impor menambahkan akhiran angka pada nama baru. Tidak ada akun, paket lama atau riwayat yang dihapus. Jangan menjalankan migrate:fresh. Jika ingin menarik paket, gunakan menu Admin untuk menonaktifkannya. Migrasi data ini sengaja tidak menyediakan rollback otomatis agar paket dengan riwayat tidak ikut terhapus.
 
 Berkas sumber ada di resources/soal/seri-a. Tiap baris soal berupa larik pertanyaan, lima pilihan menurut urutan nilai tertinggi ke terendah, lalu alasan jawaban. Setelah impor, gunakan admin untuk mengubah paket yang belum dikerjakan atau menyalin versi baru. Perubahan file JSON tidak otomatis memperbarui data yang sudah diimpor.
+
+## Paket 07–16 · SKD Lanjutan 2026/2027
+
+Seri B menambahkan sepuluh paket aktif berisi 1.100 soal latihan orisinal. Setiap paket memuat 30 TWK, 35 TIU dan 45 TKP dengan waktu 100 menit. Setelah semua migrasi berhasil, instalasi baru memiliki 16 paket dan 1.760 soal. Paket yang dibuat sendiri oleh admin dihitung terpisah.
+
+- TWK menggunakan dua peristiwa, kutipan, atau persoalan konstitusional untuk menguji penerapan konsep yang berdekatan.
+- TIU mencakup penalaran induktif, pemilihan tim dengan beberapa batasan, kecukupan data, perbandingan, hitungan bertahap, rotasi dan matriks simbol.
+- TKP menggabungkan dua kewajiban dalam satu keputusan. Pilihan terbaik menangani kedua masalah secara langsung. Pilihan bernilai lebih rendah dapat menangani sebagian masalah atau memerlukan tindak lanjut. Pembobotannya adalah penilaian latihan.
+
+Sebagian subkasus muncul dalam kombinasi berbeda di paket lain. Sejumlah soal TIU memakai keluarga pola yang sama dengan parameter dan solusi berbeda. Setiap pertanyaan utuh diperiksa terhadap pertanyaan lain dan bank lama setelah normalisasi kapitalisasi, tanda baca dan spasi. Pemeriksaan tersebut tidak mengukur kesamaan makna.
+
+Acuan materi adalah [KepmenPANRB Nomor 674 Tahun 2026, Lampiran I bagian F](https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf). Bentuk latihan mempertimbangkan [rangkuman pengalaman peserta 2024](https://blog.analitica.id/fr-skd-cpns-terbaru/) dan [pembahasan tipe latihan 2026](https://blog.ayocpns.com/berita/try-out-skd-cpns-dengan-fr-terbaru-gratis-2026-pakai-soal-tipe-baru-serentak-nasional-pada-10-16-oktober-2026/). Label 2026/2027 menunjukkan siklus persiapan. Pada 1 Januari 2027, [jadwal Kementan halaman 16](https://casn.pertanian.go.id/berkas/01a229d1-adaa-7c41-9d0c-3d29e7ffad16/pengumuman-cpns-kementan-tahun-2026.pdf#page=16) memuat pelaksanaan SKD pada Februari 2027. Seri ini tidak mengklaim berisi FR peserta ujian tersebut atau naskah resmi.
+
+Untuk hosting aktif, cadangkan database lalu jalankan di Terminal cPanel dengan PHP CLI 8.2+.
+
+```bash
+cd /home/tcinovas/siapcpns.tcinovasi.com
+git pull --ff-only origin main
+php artisan migrate --force
+php artisan view:clear
+```
+
+Migrasi membaca `resources/soal/seri-b/07.json` sampai `16.json`. Jika ditemukan soal ganda, seluruh transaksi impor Seri B dibatalkan dan pesan menunjukkan sumber konflik. Periksa ID terkait di bank soal sebelum mencoba lagi. Nama paket yang sudah dipakai mendapat akhiran angka pada paket baru. Gunakan dashboard admin untuk menonaktifkan paket tanpa menghapus riwayat ujian. Jalankan `php tests/check.php` dengan pdo_sqlite untuk menguji integrasi dalam database sementara.

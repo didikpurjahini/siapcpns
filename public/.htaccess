@@ -1,3 +1,7 @@
+# Keep hosting error pages from being rewritten to an uninstalled application.
+ErrorDocument 403 default
+ErrorDocument 404 default
+
 <IfModule mod_rewrite.c>
     <IfModule mod_negotiation.c>
         Options -MultiViews -Indexes

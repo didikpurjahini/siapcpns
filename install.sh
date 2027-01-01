@@ -39,6 +39,7 @@ for path in composer.json "$private"; do
         die "Koneksi HTTPS gagal saat memeriksa $path. Instalasi dihentikan."
     case "$status" in
         403|404) printf 'Proteksi %s: HTTP %s\n' "$path" "$status" ;;
+        5??) die "HTTP $status untuk /$path. Periksa log Errors di cPanel, PHP web dan public/.htaccess. Instalasi belum dilanjutkan." ;;
         *) die "HTTP $status untuk /$path. Instalasi dihentikan. Atur Document Root cPanel ke $APP/public dan bersihkan cache hosting." ;;
     esac
 done

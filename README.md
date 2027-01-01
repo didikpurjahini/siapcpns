@@ -4,14 +4,14 @@ Simulasi SKD Laravel 12 dengan akun peserta, riwayat permanen, dashboard admin d
 
 ## Instalasi satu folder di cPanel
 
-Seluruh repo, vendor, storage dan .env berada di `/home/tcinovas/siapcpns.tcinovasi.com`. Gunakan folder itu sebagai document root untuk [siapcpns.tcinovasi.com](https://siapcpns.tcinovasi.com/). Aplikasi berjalan dari URL utama tanpa akhiran /public.
+Seluruh repo, vendor, storage dan .env berada di `/home/tcinovas/siapcpns.tcinovasi.com`. Di cPanel → Domains → Manage, atur **New Document Root** ke `siapcpns.tcinovasi.com/public` untuk [siapcpns.tcinovasi.com](https://siapcpns.tcinovasi.com/). Aplikasi berjalan dari URL utama tanpa akhiran /public.
 
-Gunakan Apache atau LiteSpeed yang menjalankan .htaccess, mod_rewrite dengan dukungan END dan Options, SSL aktif, curl, Bash, Git, Composer 2 serta PHP CLI dan web 8.2+ dengan pdo_mysql, mbstring, fileinfo, XML dan DOM. Gunakan MySQL 8+ atau MariaDB 10.6+. Pastikan DNS sudah mengarah ke hosting ini dan koneksi HTTPS ke domain bisa dilakukan dari terminal hosting.
+Gunakan Apache atau LiteSpeed yang menjalankan public/.htaccess dan mod_rewrite, SSL aktif, curl, Bash, Git, Composer 2 serta PHP CLI dan web 8.2+ dengan pdo_mysql, mbstring, fileinfo, XML dan DOM. Gunakan MySQL 8+ atau MariaDB 10.6+. Pastikan DNS sudah mengarah ke hosting ini dan koneksi HTTPS ke domain bisa dilakukan dari terminal hosting.
 
 ### Pemasangan baru
 
 1. Buat database kosong khusus aplikasi, tambahkan pengguna MySQL dengan hak penuh pada database itu. Catat nama lengkap termasuk awalan cPanel.
-2. Cadangkan isi domain lama di luar area web. Untuk folder domain kosong, jalankan di Terminal cPanel.
+2. Cadangkan isi domain lama di luar area web. Untuk folder domain kosong, jalankan di Terminal cPanel. Jika cPanel sudah membuat folder public, ikuti panduan folder tidak kosong di bawah.
 
 ```bash
 cd /home/tcinovas/siapcpns.tcinovasi.com
@@ -30,7 +30,7 @@ git checkout -b main --track origin/main
 bash install.sh
 ```
 
-3. Installer mengecek bahwa domain melayani file uji acak dari public dan memblokir akses langsung ke composer.json serta jalur bank soal dengan HTTP 403. Untuk memeriksa saja, gunakan `bash install.sh --check`. Jika gagal, periksa SSL, document root dan .htaccess. Jangan taruh kredensial di folder domain sebelum pemeriksaan berhasil. Pertahankan .htaccess saat memperbarui situs. Bila menambah aset statis, sesuaikan daftar aset di .htaccess.
+3. Installer mengecek bahwa domain melayani file uji acak dari public dan memblokir akses langsung ke composer.json serta jalur bank soal dengan HTTP 403 atau 404. Installer membuat lalu membersihkan file uji sementara. Jika composer.json menghasilkan HTTP 200, periksa kembali document root, bersihkan cache hosting untuk subdomain dan jalankan pemeriksaan ulang. Jika perubahan document root tidak tersedia, minta dukungan hosting mengarahkannya ke `/home/tcinovas/siapcpns.tcinovasi.com/public` sebelum melanjutkan. Untuk memeriksa saja, gunakan `bash install.sh --check`. Jika gagal, periksa SSL, document root dan .htaccess. Jangan taruh kredensial di folder domain sebelum pemeriksaan berhasil. Pertahankan public/.htaccess saat memperbarui situs.
 4. Masukkan host, port, nama database, nama pengguna dan sandi MySQL. Buat akun admin memakai email baru dan kata sandi minimal 12 karakter. Installer mengatur .env, menjalankan migrasi, mengisi paket pertama dan mengaktifkan cache Laravel. File .env yang sudah ada dipertahankan. Jangan masukkan kredensial ke Git.
 5. Buka /login untuk admin, /admin untuk kelola paket, /daftar untuk peserta dan /ranking untuk papan peringkat.
 

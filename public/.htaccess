@@ -5,6 +5,10 @@
 
     RewriteEngine On
 
+    # Reject private paths even before Composer has installed Laravel.
+    RewriteRule ^(?:composer[.](?:json|lock)|artisan|install[.]sh)$ - [F,L,NC]
+    RewriteRule ^(?:resources|vendor|bootstrap|config|database|scripts|tests)(?:/|$) - [F,L,NC]
+
     # Handle Authorization Header
     RewriteCond %{HTTP:Authorization} .
     RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]

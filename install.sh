@@ -7,7 +7,7 @@ DOMAIN=siapcpns.tcinovasi.com
 [[ $# == 0 || ( $# == 1 && $1 == --check ) ]] || { echo "bash install.sh [--check]" >&2; exit 1; }
 die() { printf '%s\n' "$*" >&2; exit 1; }
 [[ "$APP" == "$(cd "$HOME" && pwd -P)/$DOMAIN" ]] || die "Jalankan installer dari $HOME/$DOMAIN."
-[[ -f .htaccess && -f public/index.php && -f artisan ]] || die "Pastikan semua file repo termasuk .htaccess sudah tersedia."
+[[ -f .htaccess && -f public/.htaccess && -f public/index.php && -f composer.json && -f artisan ]] || die "Pastikan semua file repo termasuk .htaccess sudah tersedia."
 [[ ! -L .env && ! -L public ]] || die "Periksa tautan .env atau public."
 command -v curl >/dev/null || die "curl diperlukan untuk mengecek akses HTTPS."
 if [[ -z "${PHP_BIN:-}" ]]; then
@@ -25,18 +25,25 @@ COMPOSER_BIN=${COMPOSER_BIN:-$(command -v composer || true)}
 # Confirm the real domain serves this checkout and enforces the project root rules.
 token=$("$PHP_BIN" -r 'echo bin2hex(random_bytes(16));')
 probe="skd-probe-$token.txt"
-trap 'rm -f -- "public/$probe"' EXIT
+private="resources/soal/skd-check-$token.txt"
+trap 'rm -f -- "public/$probe" "$private"' EXIT
 printf '%s' "$token" > "public/$probe"
-chmod 644 "public/$probe"
-fetch() { curl -sS --connect-timeout 10 --max-time 25 "$@"; }
-[[ "$(fetch "https://$DOMAIN/$probe")" == "$token" ]] ||
-    die "Periksa SSL, document root $APP dan dukungan RewriteRule di .htaccess."
-rm -f -- "public/$probe"
-trap - EXIT
-for path in composer.json resources/soal/skd-check.txt; do
-    [[ "$(fetch -o /dev/null -w '%{http_code}' "https://$DOMAIN/$path?$token")" == 403 ]] ||
-        die "Akses $path belum diblokir dengan HTTP 403. Periksa .htaccess sebelum instalasi."
+printf '%s' "$token" > "$private"
+chmod 644 "public/$probe" "$private"
+fetch() { curl -sS --connect-timeout 10 --max-time 25 -H 'Cache-Control: no-cache' "$@"; }
+[[ "$(fetch -f "https://$DOMAIN/$probe")" == "$token" ]] ||
+    die "Periksa SSL dan atur Document Root cPanel ke $APP/public."
+# Check existing files. Never request secrets, print the response body or follow redirects.
+for path in composer.json "$private"; do
+    status=$(fetch -o /dev/null -w '%{http_code}' "https://$DOMAIN/$path?skd=$token") ||
+        die "Koneksi HTTPS gagal saat memeriksa $path. Instalasi dihentikan."
+    case "$status" in
+        403|404) printf 'Proteksi %s: HTTP %s\n' "$path" "$status" ;;
+        *) die "HTTP $status untuk /$path. Instalasi dihentikan. Atur Document Root cPanel ke $APP/public dan bersihkan cache hosting." ;;
+    esac
 done
+rm -f -- "public/$probe" "$private"
+trap - EXIT
 if [[ ${1:-} == --check ]]; then
     echo "Pemeriksaan awal berhasil. Folder domain: $APP"
     exit 0

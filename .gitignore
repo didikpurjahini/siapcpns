@@ -24,3 +24,4 @@ Homestead.yaml
 Thumbs.db
 /database/*.sqlite*
 /public/skd-probe-*.txt
+/resources/soal/skd-check-*.txt

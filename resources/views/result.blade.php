@@ -20,7 +20,7 @@
 <label><input type="checkbox" onchange="document.querySelectorAll('.full').forEach(el=>el.hidden=this.checked)"> Hanya soal dengan nilai di bawah 5</label>
 @foreach($review as $q)
 <details class="card {{ $q['score'] === 5 ? 'full' : '' }}">
-<summary>{{ $loop->iteration }} · {{ $q['section'] }} · {{ $q['score'] }}/5 &nbsp; {{ $q['prompt'] }}</summary>
+<summary>{{ $loop->iteration }} · {{ $q['section'] }} · {{ $q['score'] }}/5 &nbsp; <span class="review-prompt">{{ $q['prompt'] }}</span></summary>
 @if($q['choice'] === null)<p>Tidak dijawab</p>@endif
 @foreach($q['choices'] as $i => $answer)
 <p class="{{ $q['points'][$i]===5 ? 'best' : '' }}">{{ chr(65+$i) }}. {{ $answer }} ({{ $q['points'][$i] }} poin) {{ $q['choice'] === $i ? '← Jawabanmu' : '' }}</p>

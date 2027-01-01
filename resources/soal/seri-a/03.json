@@ -1,0 +1,998 @@
+{
+  "TWK": [
+    [
+      "Nilai sila mana yang paling langsung tercermin dalam tindakan berikut? Petugas menghentikan perlakuan merendahkan martabat seorang tahanan meskipun ia dibenci warga.",
+      "Kemanusiaan yang adil dan beradab",
+      "Persatuan Indonesia",
+      "Kerakyatan melalui permusyawaratan perwakilan",
+      "Keadilan sosial bagi seluruh rakyat Indonesia",
+      "Ketuhanan Yang Maha Esa",
+      "Martabat melekat pada setiap manusia terlepas dari statusnya."
+    ],
+    [
+      "Sikap kebangsaan mana yang paling tepat menggambarkan ilustrasi ini? Sebuah kelompok menuntut wilayahnya keluar dari Indonesia untuk mendirikan negara tersendiri.",
+      "Separatisme",
+      "Nasionalisme inklusif",
+      "Chauvinisme",
+      "Primordialisme sempit",
+      "Kosmopolitanisme yang meniadakan identitas nasional",
+      "Tujuan pemisahan wilayah membedakannya dari tuntutan otonomi."
+    ],
+    [
+      "Tujuan nasional dalam Pembukaan UUD 1945 mana yang paling langsung dilayani program ini? Perpustakaan keliling membuka kelas literasi di wilayah tanpa akses sekolah lanjutan.",
+      "Mencerdaskan kehidupan bangsa",
+      "Ikut melaksanakan ketertiban dunia",
+      "Memperluas kekuasaan teritorial",
+      "Melindungi segenap bangsa dan seluruh tumpah darah",
+      "Memajukan kesejahteraan umum",
+      "Literasi meningkatkan kemampuan belajar masyarakat."
+    ],
+    [
+      "Semangat peristiwa mana yang paling spesifik diterapkan kembali? Delegasi organisasi pemuda daerah sepakat menjunjung satu bahasa persatuan tanpa menghapus bahasa ibu.",
+      "Sumpah Pemuda",
+      "Proklamasi Kemerdekaan",
+      "Perumusan dasar negara dalam sidang BPUPKI",
+      "Pengesahan konstitusi oleh PPKI",
+      "Konferensi Asia Afrika",
+      "Ikrar bahasa persatuan menjadi ciri Kongres Pemuda II tahun 1928."
+    ],
+    [
+      "Aspek integritas apa yang paling menonjol? Staf menolak tekanan atasan untuk merekayasa evaluasi sekalipun terancam kehilangan posisi.",
+      "Keberanian moral",
+      "Kesederhanaan",
+      "Kejujuran",
+      "Tanggung jawab",
+      "Konsistensi",
+      "Risiko pribadi saat membela prinsip menonjolkan keberanian moral."
+    ],
+    [
+      "Masalah utama apa yang harus dicegah pada kasus ini? Penyusun pedoman menyalin analisis peneliti lain dan mengaku sebagai penulis aslinya.",
+      "Plagiarisme",
+      "Manipulasi data",
+      "Pemborosan sumber daya",
+      "Pelanggaran kerahasiaan",
+      "Konflik kepentingan",
+      "Pengakuan atas karya orang lain tanpa atribusi merupakan plagiarisme."
+    ],
+    [
+      "Instrumen mana yang paling langsung mengatasi masalah integritas berikut? Pegawai yang mengetahui pelanggaran enggan bersaksi karena takut identitasnya tersebar dan dibalas.",
+      "Kanal pelaporan terlindungi",
+      "Deklarasi dan pengalihan penilaian",
+      "Pemisahan fungsi persetujuan dan pembayaran",
+      "Pencatatan riwayat perubahan",
+      "Publikasi kriteria seleksi",
+      "Saluran yang menjaga identitas dan mencegah pembalasan menjawab hambatan pelaporan."
+    ],
+    [
+      "Prinsip tata kelola apa yang paling langsung diperkuat? Warga ikut menyusun prioritas sebelum anggaran diputuskan.",
+      "Partisipasi",
+      "Efisiensi",
+      "Efektivitas",
+      "Transparansi",
+      "Akuntabilitas",
+      "Keterlibatan dalam penyusunan keputusan adalah partisipasi."
+    ],
+    [
+      "Nilai dasar bela negara apa yang paling spesifik terlihat? Pelajar merawat situs bersejarah daerah sebagai bagian dari warisan Indonesia.",
+      "Cinta tanah air",
+      "Kesadaran berbangsa dan bernegara",
+      "Kesetiaan kepada Pancasila",
+      "Rela berkorban",
+      "Kemampuan awal bela negara",
+      "Perawatan warisan memperlihatkan rasa memiliki terhadap tanah air."
+    ],
+    [
+      "Bidang ketahanan nasional mana yang paling langsung menjadi sasaran upaya ini? Komunitas mendokumentasikan bahasa daerah yang kehilangan penutur muda.",
+      "Sosial budaya",
+      "Pertahanan dan keamanan",
+      "Ideologi",
+      "Politik",
+      "Ekonomi",
+      "Keberlanjutan bahasa adalah aspek sosial budaya."
+    ],
+    [
+      "Langkah warga mana yang paling sesuai dengan peran sipil dalam situasi tersebut? Kelurahan ingin membangun keterampilan praktis warga menghadapi peringatan bencana sebelum kejadian.",
+      "Mengikuti latihan evakuasi yang dipandu petugas",
+      "Menyediakan keahlian profesi melalui koordinasi relawan",
+      "Mengoreksi kabar keliru dengan sumber terverifikasi",
+      "Menjaga kerahasiaan informasi operasional terbatas",
+      "Melapor melalui saluran resmi dengan fakta yang dapat diperiksa",
+      "Simulasi terbimbing melatih respons langsung terhadap tanda bahaya."
+    ],
+    [
+      "Dalam siklus penanggulangan bencana, tindakan mana yang sedang digambarkan? Pemerintah membangun kembali jembatan yang hancur dengan desain permanen lebih tahan bencana.",
+      "Rekonstruksi",
+      "Mitigasi fisik",
+      "Kesiapsiagaan",
+      "Tanggap darurat",
+      "Rehabilitasi layanan",
+      "Pembangunan kembali prasarana permanen merupakan rekonstruksi."
+    ],
+    [
+      "Lembaga mana yang memiliki kewenangan konstitusional terkait persoalan ini? Presiden dan wakil presiden terpilih akan dilantik oleh lembaga yang disebut Pasal 3 ayat (2) UUD 1945.",
+      "MPR",
+      "Mahkamah Konstitusi",
+      "Badan Pemeriksa Keuangan",
+      "DPR",
+      "DPD",
+      "Pelantikan keduanya merupakan tugas MPR."
+    ],
+    [
+      "Ketentuan UUD 1945 mana yang paling spesifik menjadi dasar tuntutan ini? Warga menolak perlakuan hukum istimewa bagi keluarga pejabat dan menekankan kesamaan kedudukan warga dalam hukum dan pemerintahan.",
+      "Pasal 27 ayat (1)",
+      "Pasal 28E ayat (3)",
+      "Pasal 28F",
+      "Pasal 29 ayat (2)",
+      "Pasal 31 ayat (1)",
+      "Pasal 27 ayat (1) menegaskan persamaan kedudukan warga negara."
+    ],
+    [
+      "Asas pemilu mana yang paling langsung dilanggar? Posisi bilik membuat tanda pada surat suara terlihat jelas oleh orang di luar.",
+      "Rahasia",
+      "Jujur",
+      "Langsung",
+      "Umum",
+      "Bebas",
+      "Kerahasiaan melindungi pilihan pemilih dari pengetahuan pihak lain."
+    ],
+    [
+      "Peran konsep kebangsaan mana yang paling tepat? Untuk menentukan batas masa jabatan presiden, peserta debat merujuk pada norma konstitusi tertulis.",
+      "UUD 1945 sebagai hukum dasar tertulis",
+      "NKRI sebagai bentuk negara",
+      "Bhinneka Tunggal Ika sebagai semboyan persatuan",
+      "Bahasa Indonesia sebagai bahasa negara",
+      "Pancasila sebagai dasar nilai",
+      "Batas kewenangan dan masa jabatan diatur konstitusi."
+    ],
+    [
+      "Fungsi lembaga perwakilan atau bentuk hak DPR mana yang paling spesifik terlihat? Usai proses angket, DPR mengambil langkah formal untuk menyampaikan sikap kelembagaan sebagai tindak lanjut hasil penyelidikan.",
+      "Hak menyatakan pendapat",
+      "Legislasi",
+      "Anggaran",
+      "Hak interpelasi",
+      "Hak angket",
+      "Tindak lanjut berupa pernyataan sikap formal dapat menggunakan hak menyatakan pendapat."
+    ],
+    [
+      "Dokumen atau peristiwa mana yang paling tepat menjadi sumber utama kajian? Siswa membandingkan naskah kompromi Panitia Sembilan dengan rumusan final Pembukaan UUD 1945.",
+      "Piagam Jakarta 22 Juni 1945",
+      "Sidang PPKI 18 Agustus 1945",
+      "Deklarasi Djuanda 1957",
+      "Boedi Oetomo 1908",
+      "Kongres Pemuda II 1928",
+      "Piagam Jakarta merupakan hasil perumusan Panitia Sembilan pada Juni 1945."
+    ],
+    [
+      "Pola hubungan antarkelompok mana yang paling tampak? Warga memberikan kesempatan tetangganya merayakan tradisi berbeda tanpa ikut melakukan ritualnya.",
+      "Toleransi",
+      "Kerja sama",
+      "Akomodasi melalui mediasi",
+      "Akulturasi",
+      "Segregasi",
+      "Menghormati pelaksanaan praktik yang berbeda merupakan toleransi."
+    ],
+    [
+      "Pilih konsep yang sesuai dengan hubungan pusat dan daerah ini. Dalam model hipotetis, seluruh keputusan substantif ditentukan pemerintah pusat dan daerah hanya mengikuti perintahnya.",
+      "Sentralisasi",
+      "Kerja sama antardaerah",
+      "Desentralisasi",
+      "Dekonsentrasi",
+      "Tugas pembantuan",
+      "Pemusatan keputusan menandai sentralisasi."
+    ],
+    [
+      "Tahap pengambilan keputusan bersama mana yang digambarkan? Peserta menyusun daftar beberapa pilihan waktu rapat tanpa membandingkannya dulu.",
+      "Penyusunan alternatif",
+      "Musyawarah",
+      "Pemungutan suara",
+      "Evaluasi pelaksanaan",
+      "Identifikasi masalah",
+      "Penyusunan alternatif menghasilkan pilihan untuk dipertimbangkan."
+    ],
+    [
+      "Prinsip konstitusional apa yang paling langsung tercermin? Presiden memerlukan pertimbangan DPR saat mengangkat duta. Apa makna hubungan antarlembaga tersebut?",
+      "Pengawasan dan pengimbangan kekuasaan",
+      "Negara hukum",
+      "Kedaulatan rakyat",
+      "Kemerdekaan kekuasaan kehakiman",
+      "Pembatasan masa jabatan",
+      "Keterlibatan lembaga lain menciptakan mekanisme saling mengimbangi."
+    ],
+    [
+      "Hubungan nilai Pancasila dengan kebijakan mana yang paling tepat menjadi fokus koreksi? Slogan resmi kontingen menganggap daerah lain sebagai musuh walau kegiatan bertujuan membangun solidaritas Indonesia.",
+      "Penguatan persatuan nasional",
+      "Pelibatan rakyat dalam permusyawaratan",
+      "Pemerataan manfaat pembangunan",
+      "Perlindungan kebebasan beragama",
+      "Penghormatan martabat manusia",
+      "Slogan memecah identitas nasional dengan permusuhan antardaerah."
+    ],
+    [
+      "Apa fungsi bahasa Indonesia yang paling menonjol? Kementerian menggunakan bahasa Indonesia untuk menyusun naskah keputusan dan surat dinas.",
+      "Bahasa administrasi negara",
+      "Pemersatu antarsuku",
+      "Pengantar pendidikan",
+      "Sarana pengembangan ilmu",
+      "Lambang identitas nasional",
+      "Penggunaan dalam dokumen kedinasan melayani administrasi negara."
+    ],
+    [
+      "Tentukan pola dasar kalimat berikut. S berarti subjek, P predikat, O objek, Pel pelengkap, K keterangan. Kakaknya menjadi arsitek.",
+      "S–P–Pel",
+      "S–P–O",
+      "S–P–O–K",
+      "K–S–P–O",
+      "S–P–K",
+      "Arsitek melengkapi predikat menjadi dan tidak dapat dijadikan subjek melalui pemasifan."
+    ],
+    [
+      "Hubungan makna antarklausa apa yang dominan? Panitia memperluas pintu agar pengguna kursi roda dapat masuk.",
+      "Tujuan",
+      "Syarat",
+      "Konsesif",
+      "Waktu",
+      "Sebab",
+      "Agar menandai hasil yang diharapkan."
+    ],
+    [
+      "Jenis perbaikan apa yang diperlukan agar kalimat menjadi efektif? Karena hujan turun sehingga pertandingan ditunda.",
+      "Menghapus salah satu penghubung ganda sebab-akibat",
+      "Menghilangkan penanda jamak yang berlebihan",
+      "Memulihkan subjek dengan menghapus kata depan pembuka",
+      "Menyejajarkan bentuk kata dalam perincian",
+      "Menghilangkan pengulangan makna kewajiban",
+      "Pertahankan karena atau sehingga saja supaya ada induk kalimat."
+    ],
+    [
+      "Kalimat mana yang menjadi inti pernyataan berikut? Sebelum panitia mengubah jadwal, petugas lapangan meninjau lokasi yang sempat tergenang.",
+      "Petugas meninjau lokasi.",
+      "Panitia mengubah jadwal.",
+      "Pimpinan menyetujui anggaran.",
+      "Tim menyusun laporan.",
+      "Warga mengajukan usul.",
+      "Klausa sebelum hanya menerangkan waktu. Induknya menyatakan petugas meninjau lokasi."
+    ],
+    [
+      "Pilih simpulan yang paling didukung data dalam kutipan. Pada April, 80 orang menghasilkan 100 kunjungan. Pada Mei, 80 orang menghasilkan 130 kunjungan.",
+      "Jumlah kunjungan naik, tetapi jumlah pengunjung unik tetap.",
+      "Kenaikan jumlah pengguna belum diikuti kenaikan persentase kepuasan.",
+      "Waktu tunggu menurun meski jumlah permohonan naik.",
+      "Kenaikan persentase tidak selalu berarti kenaikan jumlah orang.",
+      "Data belum cukup untuk membandingkan kedua periode.",
+      "Jumlah orang tetap 80, tetapi frekuensi kunjungan bertambah 30."
+    ],
+    [
+      "Apa kekeliruan penalaran yang paling jelas dalam pernyataan ini? Kita harus membangun gedung baru atau menghentikan semua layanan, padahal gedung sewa tersedia.",
+      "Membatasi pilihan seolah hanya ada dua kemungkinan",
+      "Menyimpangkan pendapat lawan sebelum membantahnya",
+      "Generalisasi dari sampel terlalu sempit",
+      "Menganggap urutan waktu membuktikan sebab",
+      "Menyerang pribadi alih-alih argumen",
+      "Alternatif sewa menunjukkan masih ada pilihan selain dua yang diajukan."
+    ]
+  ],
+  "TIU": [
+    [
+      "Semua arsitek adalah anggota tim desain. Beberapa konsultan adalah arsitek. Apa yang pasti benar?",
+      "Sebagian konsultan adalah anggota tim desain",
+      "Semua konsultan adalah arsitek",
+      "Semua anggota tim desain adalah konsultan",
+      "Tidak ada arsitek yang merupakan konsultan",
+      "Semua anggota tim desain adalah arsitek",
+      "Anggota konsultan yang termasuk arsitek otomatis masuk kelompok anggota tim desain. Tidak ada dasar untuk membalik implikasi."
+    ],
+    [
+      "Semua bus hijau termasuk angkutan resmi. Tidak satu pun angkutan resmi termasuk kendaraan sewa. Simpulan yang mengikuti kedua premis?",
+      "Tidak ada bus hijau yang termasuk kendaraan sewa",
+      "Semua angkutan resmi termasuk bus hijau",
+      "Sebagian kendaraan sewa termasuk angkutan resmi",
+      "Semua kendaraan sewa termasuk bus hijau",
+      "Sebagian bus hijau termasuk kendaraan sewa",
+      "Seluruh kelompok bus hijau berada di dalam angkutan resmi yang terpisah dari kendaraan sewa."
+    ],
+    [
+      "Jika data valid, maka kode terbit. Jika kode terbit, maka pesan terkirim. Ternyata tidak benar bahwa pesan terkirim. Apa simpulan pasti?",
+      "Tidak benar bahwa data valid",
+      "data valid",
+      "kode terbit",
+      "pesan terkirim",
+      "Belum dapat ditentukan apakah kode terbit",
+      "Dengan modus tollens dua kali, penyangkalan atas “pesan terkirim” meniadakan “kode terbit”, kemudian “data valid”."
+    ],
+    [
+      "Dari sepuluh loket yang menerapkan reservasi, delapan mencatat peningkatan kecepatan layanan. Tidak ada kelompok pembanding. Inferensi paling hati-hati?",
+      "Reservasi mungkin berkaitan dengan peningkatan kecepatan layanan dan perlu diuji lagi",
+      "Penerapan pasti berhasil di semua tempat",
+      "Dua kegagalan membuktikan metode selalu merugikan",
+      "Tidak mungkin ada faktor lain",
+      "Semua lokasi tanpa metode ini pasti mengalami penurunan",
+      "Delapan dari sepuluh mendukung dugaan awal. Tanpa pembanding, hubungan kausal belum terbukti."
+    ],
+    [
+      "Selama enam pekan, antrean terpanjang pada lima pekan terjadi hari Selasa. Jika keadaan serupa, perkiraan yang paling didukung?",
+      "Selasa layak diprioritaskan untuk tambahan petugas",
+      "Semua hari pasti sama sibuk",
+      "Pekan depan pasti tidak ada antrean",
+      "Antrean hanya terjadi pada Selasa",
+      "Selain Selasa, tidak perlu petugas sama sekali",
+      "Pola lima dari enam pekan memberi dasar membuat perkiraan probabilistik, tanpa menjamin pengulangan."
+    ],
+    [
+      "Hani finis tepat sebelum Fina. Joko finis sesudah Fina tetapi sebelum Intan. Gilang paling awal. Hanya mereka berlima yang berlomba. Siapa urutan ke-3?",
+      "Fina",
+      "Gilang",
+      "Hani",
+      "Intan",
+      "Joko",
+      "Urutan lengkap dari awal adalah Gilang, Hani, Fina, Joko, Intan."
+    ],
+    [
+      "Lima kursi sebaris menghadap utara. Dari sudut pandang orang menghadap utara, Hani paling kanan, Joko tepat di kiri Hani, Intan di tengah, dan Fina di kiri Gilang. Siapa di sebelah kanan langsung Fina?",
+      "Gilang",
+      "Fina",
+      "Hani",
+      "Intan",
+      "Joko",
+      "Dari kiri ke kanan susunannya Fina, Gilang, Intan, Joko, Hani."
+    ],
+    [
+      "Hani lebih tua dari Fina dan lebih muda dari Joko. Gilang lebih muda dari Fina, tetapi lebih tua dari Intan. Siapa yang usianya berada di tengah?",
+      "Fina",
+      "Gilang",
+      "Hani",
+      "Intan",
+      "Joko",
+      "Urutan tertua ke termuda adalah Joko, Hani, Fina, Gilang, Intan."
+    ],
+    [
+      "Sebuah tim harus berisi tiga dari Hani, Fina, Joko, Intan, Gilang. Jika Hani masuk maka Fina ikut. Fina tidak boleh bersama Joko. Gilang wajib masuk. Komposisi mana yang sah?",
+      "Hani, Fina, Gilang",
+      "Hani, Joko, Gilang",
+      "Fina, Joko, Gilang",
+      "Hani, Intan, Gilang",
+      "Fina, Intan, Hani",
+      "Hani didampingi Fina, tidak ada Joko dan Gilang tercantum. Opsi lain melanggar minimal satu syarat."
+    ],
+    [
+      "Nilai (42 ÷ 7 + 3) × 4 − 6 adalah …",
+      "30",
+      "29",
+      "32",
+      "33",
+      "27",
+      "Isi kurung = 9. Hasilnya 36 − 6 = 30."
+    ],
+    [
+      "Hitung 5/8 + 3/4 × 2/3.",
+      "9/8",
+      "3/4",
+      "5/4",
+      "1",
+      "7/8",
+      "Perkalian menghasilkan 1/2 atau 4/8. Tambahkan 5/8."
+    ],
+    [
+      "Berapa 20% dari 280 ditambah 0,25 × 72?",
+      "74",
+      "70",
+      "72",
+      "80",
+      "76",
+      "Bagian persentase = 56. Seperempat bagian kedua = 18. Jumlahkan."
+    ],
+    [
+      "Jika 3x + 5 = 26, maka 3x − 2 = …",
+      "19",
+      "22",
+      "16",
+      "17",
+      "20",
+      "Kurangi kedua ruas dengan 5 lalu bagi 3, sehingga x = 7. Substitusikan ke 3x − 2."
+    ],
+    [
+      "Berapa nilai √196 + 3³ ÷ 3?",
+      "23",
+      "25",
+      "26",
+      "21",
+      "22",
+      "Akar pertama = 14. Pangkat tiga dibagi bilangan asal menjadi kuadrat, yaitu 9."
+    ],
+    [
+      "Tentukan suku berikutnya. 5, 11, 19, 29, 41, …",
+      "55",
+      "56",
+      "53",
+      "54",
+      "58",
+      "Beda berturut-turut bertambah dua, mulai 6. Selanjutnya tambahkan 14."
+    ],
+    [
+      "Tentukan suku berikutnya. 3, 7, 15, 31, 63, …",
+      "127",
+      "125",
+      "130",
+      "126",
+      "124",
+      "Kalikan suku sebelumnya dengan dua, lalu tambahkan satu."
+    ],
+    [
+      "Tentukan suku berikutnya. 3, 9, 5, 14, 7, 19, …",
+      "9",
+      "10",
+      "7",
+      "12",
+      "8",
+      "Posisi ganjil bertambah 2 dari 3, sedangkan posisi genap bertambah 5 dari 9."
+    ],
+    [
+      "Tentukan suku berikutnya. 243, 81, 27, 9, …",
+      "3",
+      "1",
+      "0",
+      "4",
+      "5",
+      "Setiap bilangan dibagi 3. Suku terakhir yang ditampilkan adalah 9."
+    ],
+    [
+      "Tentukan suku berikutnya. 3, 4, 7, 11, 18, …",
+      "29",
+      "30",
+      "27",
+      "32",
+      "28",
+      "Jumlah dua suku terakhir adalah 11 + 18."
+    ],
+    [
+      "P = 15% dari 360. Q = 53. Bandingkan P dan Q.",
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "Hubungan tidak dapat ditentukan",
+      "P dan Q keduanya negatif",
+      "Nilai P = 54 dan Q = 53, sehingga P > Q."
+    ],
+    [
+      "P = 4/5. Q = 5/6. Bandingkan P dan Q.",
+      "P < Q",
+      "P > Q",
+      "P = Q",
+      "Hubungan tidak dapat ditentukan",
+      "P dan Q keduanya negatif",
+      "Nilai P = 4/5 dan Q = 5/6, sehingga P < Q."
+    ],
+    [
+      "P adalah rata-rata 3, 9 dan 15. Q adalah median dari 11, 7, 8. Bandingkan P dan Q.",
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "Hubungan tidak dapat ditentukan",
+      "P dan Q keduanya negatif",
+      "Nilai P = 9 dan Q = 8, sehingga P > Q."
+    ],
+    [
+      "Sebuah jaket seharga Rp300.000 mendapat potongan 20% kemudian 15% dari harga setelah diskon pertama. Berapa ribu rupiah harga akhirnya?",
+      "204",
+      "195",
+      "201",
+      "198",
+      "213",
+      "Harga dalam ribuan = 300 × 0,80 × 0,85 = 204."
+    ],
+    [
+      "9 pekerja menuntaskan proyek dalam 25 hari. Setelah bekerja 5 hari, 6 pekerja tambahan bergabung. Berapa hari lagi yang dibutuhkan jika produktivitas sama?",
+      "12",
+      "9",
+      "13",
+      "14",
+      "10",
+      "Beban tersisa 9 × 20 orang-hari dibagi 15 orang menghasilkan 12 hari."
+    ],
+    [
+      "Mobil melaju 60 km/jam selama 90 menit, lalu 75 km/jam selama 30 menit. Berapa kecepatan rata-rata seluruh perjalanan dalam km/jam?",
+      "255/4",
+      "60",
+      "65",
+      "245/4",
+      "125/2",
+      "Bagi total jarak dengan dua jam. Rata-rata tertimbang = (3 × 60 + 75) ÷ 4."
+    ],
+    [
+      "Rasio buku fiksi dan nonfiksi 3 banding 6. Selisihnya 33 buku. Berapa jumlah seluruh buku?",
+      "99",
+      "66",
+      "110",
+      "88",
+      "121",
+      "Selisih 3 bagian bernilai 33, maka tiap bagian bernilai 11. Jumlah bagian 9."
+    ],
+    [
+      "Loket A menyelesaikan 55 dari 100 berkas dan B menyelesaikan 72 dari 200. Berapa berkas yang belum selesai dari kedua loket?",
+      "173",
+      "183",
+      "158",
+      "178",
+      "188",
+      "Kurangi total 300 dengan 55 dan 72."
+    ],
+    [
+      "Rata-rata 6 peserta adalah 76. Setelah satu nilai 60 dikeluarkan, berapa rata-rata sisanya?",
+      "396/5",
+      "398/5",
+      "399/5",
+      "394/5",
+      "79",
+      "Jumlah tersisa 396 harus dibagi 5. Pecahan merupakan nilai tepat."
+    ],
+    [
+      "Satu keran mengisi bak dalam 9 jam, keran lain dalam 18 jam. Jika dibuka bersamaan dari kosong, berapa jam hingga penuh?",
+      "6",
+      "4",
+      "9",
+      "3",
+      "5",
+      "Laju gabungan 2/18 + 1/18 = 1/6 bak per jam."
+    ],
+    [
+      "Lanjutkan arah panah berikut. ↗   ↘   ↙   ↖   ↗   ?",
+      "↘",
+      "↙",
+      "↖",
+      "→",
+      "←",
+      "Putar 90° searah jarum jam tiap langkah."
+    ],
+    [
+      "Isi pola berikut. □■□□□   □□□■□   ■□□□□   □□■□□   ?",
+      "□□□□■",
+      "□□□■□",
+      "□□■□□",
+      "■□□□□",
+      "□■□□□",
+      "Kotak hitam bergeser dua tempat ke kanan secara siklis. Sesudah tempat kelima kembali ke posisi pertama."
+    ],
+    [
+      "Analogi posisi: ▲□● menjadi ●▲□. Dengan pergeseran serupa, □▲● menjadi …",
+      "●□▲",
+      "●▲□",
+      "▲□●",
+      "□●▲",
+      "▲●□",
+      "Simbol paling kanan dipindah ke depan. Urutan dua simbol lainnya tetap."
+    ],
+    [
+      "Analogi rotasi: ↗ menjadi ↘. Dengan putaran sama, ↘ menjadi …",
+      "↙",
+      "←",
+      "→",
+      "↗",
+      "↖",
+      "Kedua pasangan mengalami putaran 90° dengan arah positif searah jarum jam."
+    ],
+    [
+      "Matriks 3 × 3. Lengkapi sudut kanan bawah.\n↗  →  ↘\n↘  ↓  ↙\n↙  ←  ?",
+      "↖",
+      "↑",
+      "↘",
+      "↗",
+      "→",
+      "Ke kanan berputar 45° dan ke bawah 90° searah jarum jam. Kedua arah menghasilkan simbol yang sama."
+    ],
+    [
+      "Tumpuk dua baris titik. Titik dengan warna sama menghasilkan ○, warna berbeda menghasilkan ●. Contoh ●○○ dan ●●○ menghasilkan ○●○. Hasil ○●● dan ●○● adalah …",
+      "●●○",
+      "○○●",
+      "○○○",
+      "○●●",
+      "●●●",
+      "Bandingkan titik pada setiap posisi dari kiri ke kanan. Hanya pasangan berbeda warna yang menghasilkan titik hitam."
+    ]
+  ],
+  "TKP": [
+    [
+      "Pemohon pengguna kursi roda mendapati loket tujuan hanya bisa dijangkau dengan tangga.",
+      "Pindahkan layanan ke meja aksesibel sesuai giliran",
+      "Hubungi petugas aksesibilitas untuk mendampingi",
+      "Berikan informasi layanan daring",
+      "Minta menunggu petugas lain tanpa memeriksa akses",
+      "Minta pendamping mengurus semuanya",
+      "Pelayanan publik. Hambatan fisik dapat dihilangkan segera tanpa mengubah urutan."
+    ],
+    [
+      "Pemohon mengaku ditagih biaya tambahan tanpa bukti oleh seseorang di sekitar kantor.",
+      "Jelaskan tarif dan bantu pengaduan dengan bukti tersedia",
+      "Sampaikan tarif serta kontak pengaduan resmi",
+      "Tunjukkan papan tarif",
+      "Suruh warga mencari penjelasan sendiri",
+      "Salurkan keluhan ke tempat yang tidak berwenang",
+      "Pelayanan publik. Dugaan pungutan perlu ditindaklanjuti tanpa menuduh sebelum pemeriksaan."
+    ],
+    [
+      "Banjir menutup akses utama gedung. Jalur belakang sudah dinyatakan aman oleh pengelola.",
+      "Arahkan warga ke jalur aman dan perbarui pengumuman daring",
+      "Tempatkan petugas penunjuk arah di pintu masuk",
+      "Kirim pemberitahuan ke grup internal",
+      "Tunggu pengunjung menemukan jalur sendiri",
+      "Arahkan lewat jalur yang masih ditutup",
+      "Pelayanan publik. Informasi perlu menjangkau warga di lokasi maupun yang baru akan datang."
+    ],
+    [
+      "Pemohon prioritas resmi datang sesudah kenalan Anda yang memegang nomor reguler.",
+      "Terapkan jalur prioritas dan jelaskan kriterianya tanpa menyebut kondisi pribadi",
+      "Layani lewat jalur khusus sesuai aturan",
+      "Hubungi petugas penanggung jawab untuk memastikan",
+      "Tunda jalur khusus sampai antrean biasa sepi",
+      "Dahulukan kenalan sambil membuka kondisi pemohon",
+      "Pelayanan publik. Kesetaraan mencakup akomodasi berdasarkan kebutuhan yang diatur."
+    ],
+    [
+      "Waktu tunggu meningkat setiap Senin meski rata-rata bulanan masih baik.",
+      "Analisis beban per jam dan uji penyesuaian jadwal",
+      "Tambah kapasitas Senin berdasarkan catatan",
+      "Pantau rata-rata harian",
+      "Tunggu laporan tahunan berikutnya",
+      "Hapus data hari Senin dari evaluasi",
+      "Pelayanan publik. Rata-rata bulanan menyamarkan jam sibuk yang perlu ditangani."
+    ],
+    [
+      "Nama pada kartu antrean berbeda satu huruf dengan identitas pemohon.",
+      "Cocokkan identitas lalu perbaiki lewat prosedur koreksi",
+      "Konsultasikan perbedaan ke petugas verifikasi",
+      "Jelaskan adanya perbedaan",
+      "Minta mengambil antrean dari awal",
+      "Ubah identitas berdasarkan perkiraan",
+      "Pelayanan publik. Validasi harus mendahului koreksi agar hak orang lain terlindungi."
+    ],
+    [
+      "Pemohon ingin menjelaskan kekerasan yang dialami, sementara antrean dapat mendengar percakapan.",
+      "Tawarkan ruang aman dan hubungkan dengan petugas pendamping berwenang",
+      "Ajak berbicara di ruang privat dengan persetujuan",
+      "Tawarkan kanal pengaduan tertulis",
+      "Tunda jawaban sampai kunjungan berikut",
+      "Ungkap data pribadi pemohon di ruang terbuka",
+      "Pelayanan publik. Kerahasiaan dan pendampingan yang sesuai perlu tersedia sekaligus."
+    ],
+    [
+      "Layanan hanya tersedia di kabupaten. Pekan depan ada mobil keliling yang melayani kasus warga tersebut.",
+      "Konfirmasi cakupan, jadwal dan berkas untuk layanan keliling",
+      "Berikan jadwal mobil keliling",
+      "Tunjukkan alamat kantor kabupaten",
+      "Minta datang ke kabupaten tanpa memberi pilihan",
+      "Pastikan layanan selesai tanpa mengecek cakupan",
+      "Pelayanan publik. Kepastian cakupan menghindari perjalanan yang sia-sia."
+    ],
+    [
+      "Alamat kontak mitra berubah dan permintaan resmi selalu kembali.",
+      "Verifikasi pengganti melalui sekretariat dan perbarui direktori bersama",
+      "Hubungi sekretariat untuk mendapatkan kontak resmi",
+      "Catat surat yang gagal terkirim",
+      "Ulangi pengiriman ke alamat yang tidak aktif",
+      "Kirim berkas ke nomor pribadi tak terverifikasi",
+      "Jejaring kerja. Direktori terverifikasi memulihkan hubungan untuk seluruh tim."
+    ],
+    [
+      "Dua perwakilan paling vokal selalu menentukan hasil rapat.",
+      "Atur giliran dan gunakan penilaian usulan berdasarkan kriteria",
+      "Buka putaran masukan dari tiap unit",
+      "Perpanjang sesi diskusi bebas",
+      "Biarkan giliran bicara ditentukan dua peserta itu",
+      "Batasi suara anggota lain secara resmi",
+      "Jejaring kerja. Struktur partisipasi dan kriteria mengurangi dominasi."
+    ],
+    [
+      "Pakar satu-satunya akan pindah unit bulan depan.",
+      "Buat jadwal alih pengetahuan dan uji praktik pengganti",
+      "Adakan pelatihan singkat sebelum kepindahan",
+      "Minta salinan bahan kerja",
+      "Tunggu sampai pemindahan selesai",
+      "Hapus catatan kerja setelah kepindahan",
+      "Jejaring kerja. Praktik pengganti membuktikan keterampilan sudah berpindah."
+    ],
+    [
+      "Rekan menganggap idenya tidak diakui dalam laporan bersama.",
+      "Periksa riwayat kontribusi dan sepakati koreksi atribusi",
+      "Dengarkan keberatan lalu bicarakan dengan editor",
+      "Sarankan membahasnya saat evaluasi akhir",
+      "Hindari pembicaraan sampai proyek selesai",
+      "Gunakan konflik untuk menjatuhkan rekan",
+      "Jejaring kerja. Bukti kontribusi memberi dasar adil untuk memulihkan kepercayaan."
+    ],
+    [
+      "Dua instansi ingin membangun pusat layanan terpadu.",
+      "Sepakati alur layanan, peran dan indikator uji coba",
+      "Susun lokakarya pemetaan kebutuhan",
+      "Kumpulkan daftar layanan",
+      "Mulai layanan tanpa pembagian mandat",
+      "Janjikan hasil atas nama instansi lain",
+      "Jejaring kerja. Kesepakatan operasional membuat rencana dapat diuji."
+    ],
+    [
+      "Rapat lintas bagian rutin berakhir tanpa tindak lanjut.",
+      "Tutup rapat dengan pemilik tugas, tenggat dan pengecekan",
+      "Bagikan notula berisi keputusan",
+      "Rekam diskusi sesuai izin",
+      "Asumsikan peserta ingat tugas masing-masing",
+      "Nyatakan semua tindak lanjut selesai",
+      "Jejaring kerja. Keputusan perlu diterjemahkan menjadi tugas yang dipantau."
+    ],
+    [
+      "Kegiatan bersama melampaui target peserta tetapi biaya membengkak.",
+      "Evaluasi biaya per hasil dan perbaiki rencana bersama",
+      "Bahas deviasi anggaran dengan bendahara",
+      "Rekap pengeluaran",
+      "Tunda evaluasi biaya sampai diminta",
+      "Pindahkan pengeluaran ke kegiatan lain agar tampak sesuai",
+      "Jejaring kerja. Capaian dan sumber daya harus ditelaah bersama."
+    ],
+    [
+      "Kegiatan bersama memuat doa satu tradisi sementara peserta beragam.",
+      "Beri ruang berdoa menurut keyakinan masing-masing tanpa paksaan",
+      "Usulkan waktu hening bersama",
+      "Jelaskan bahwa keikutsertaan sukarela",
+      "Tetap gunakan satu tradisi tanpa dialog",
+      "Wajibkan semua mengikuti doa",
+      "Sosial budaya. Pengaturan inklusif menjamin kebebasan semua peserta."
+    ],
+    [
+      "Warga menghindari kontak mata dan rekan menganggapnya tidak jujur.",
+      "Nilai bukti objektif dan klarifikasi dengan sopan",
+      "Ingatkan bahwa bahasa tubuh bisa berbeda",
+      "Tunda penilaian",
+      "Mengandalkan satu stereotip",
+      "Menertawakan perbedaan",
+      "Sosial budaya. Kontak mata tidak cukup untuk menentukan kejujuran."
+    ],
+    [
+      "Media pengumuman resmi jarang dibaca masyarakat pulau kecil.",
+      "Gabungkan kanal resmi dengan radio lokal terverifikasi",
+      "Kerja sama dengan pengelola radio setempat",
+      "Perpanjang waktu tayang pengumuman",
+      "Tetap pakai satu saluran yang jarang dibaca",
+      "Nyatakan warga sengaja mengabaikan pengumuman",
+      "Sosial budaya. Variasi kanal memperluas jangkauan dengan isi tetap konsisten."
+    ],
+    [
+      "Anggota tim disisihkan dari tugas lapangan karena memiliki disabilitas tanpa konsultasi.",
+      "Diskusikan kebutuhan akses dan bagi tugas menurut kompetensi",
+      "Tanyakan dukungan yang diperlukan secara privat",
+      "Tinjau deskripsi tugas",
+      "Alihkan tugas berdasarkan asumsi pribadi",
+      "Larangan permanen mengikuti tugas lapangan",
+      "Sosial budaya. Kemampuan individual dan akomodasi menentukan penempatan yang adil."
+    ],
+    [
+      "Ada candaan tentang nama etnis dalam grup kerja.",
+      "Hentikan, dukung pihak terdampak dan ingatkan aturan",
+      "Tegur pengirim secara pribadi",
+      "Alihkan topik sementara",
+      "Anggap candaan sebagai urusan pribadi",
+      "Tambahkan candaan baru",
+      "Sosial budaya. Penghentian segera menjaga ruang kerja aman."
+    ],
+    [
+      "Masyarakat biasa memberi bingkisan setelah layanan, sementara aturan membatasinya.",
+      "Jelaskan aturan dengan hormat dan tawarkan ucapan terima kasih nonmateri",
+      "Tolak santun dengan menyebut ketentuan",
+      "Minta pendamping menjelaskan aturan",
+      "Terima dulu tanpa melaporkan",
+      "Minta bingkisan yang lebih mahal",
+      "Sosial budaya. Penghormatan budaya dapat dilakukan tanpa menerima pemberian."
+    ],
+    [
+      "Video pelatihan wajib tidak memiliki teks untuk peserta tunarungu.",
+      "Tambahkan takarir terverifikasi dan cek akses peserta",
+      "Sediakan transkrip lengkap",
+      "Berikan salinan slide",
+      "Tunda penyesuaian hingga ada protes",
+      "Batalkan keikutsertaan pihak yang membutuhkan",
+      "Sosial budaya. Takarir sinkron menghubungkan pembicaraan dengan adegan."
+    ],
+    [
+      "Pelatihan aplikasi berbenturan dengan giliran pelayanan wajib.",
+      "Atur pengganti sah atau sesi alternatif lalu praktik",
+      "Daftar sesi berikutnya setelah koordinasi",
+      "Minta materi rekaman",
+      "Lewatkan pelatihan tanpa koordinasi",
+      "Tinggalkan loket tanpa pengganti",
+      "Teknologi informasi. Keterampilan berkembang tanpa mengosongkan layanan."
+    ],
+    [
+      "Draf presentasi umum memuat tangkapan layar identitas warga.",
+      "Ganti dengan data simulasi dan periksa ulang materi",
+      "Hapus halaman yang berisi data pribadi",
+      "Tunda penayangan untuk meminta arahan",
+      "Andalkan penonton agar tidak memotret",
+      "Sebarkan salinan mentah untuk promosi",
+      "Teknologi informasi. Data simulasi mempertahankan nilai demonstrasi dengan risiko lebih rendah."
+    ],
+    [
+      "Anda salah mengirim dokumen terbatas ke alamat eksternal.",
+      "Jalankan prosedur insiden segera dan koordinasikan pembatasan paparan",
+      "Segera beri tahu pengelola keamanan data",
+      "Coba tarik surel lewat fitur resmi",
+      "Tunggu balasan penerima untuk menentukan tindakan",
+      "Hapus catatan pengiriman agar tidak terdeteksi",
+      "Teknologi informasi. Penarikan surel saja tidak memastikan salinan sudah hilang."
+    ],
+    [
+      "Grafik menunjukkan kenaikan tajam setelah definisi indikator berubah.",
+      "Samakan definisi atau pisahkan seri dan jelaskan batas perbandingan",
+      "Beri catatan jelas mengenai perubahan metode",
+      "Tanyakan tanggal perubahan",
+      "Bandingkan angka tanpa menyebut perubahan",
+      "Klaim kenaikan sebagai keberhasilan pasti",
+      "Teknologi informasi. Perbandingan memerlukan ukuran yang setara."
+    ],
+    [
+      "Koneksi kantor putus saat laporan harus dikirim. Ada jaringan cadangan resmi.",
+      "Gunakan jaringan cadangan dan pastikan tanda terima",
+      "Minta operator mengaktifkan koneksi resmi",
+      "Informasikan kendala kepada penerima",
+      "Gunakan layanan pribadi tanpa persetujuan",
+      "Nonaktifkan kontrol kantor demi kemudahan",
+      "Teknologi informasi. Kanal berwenang dan konfirmasi menjaga keamanan sekaligus tenggat."
+    ],
+    [
+      "Aplikasi penjadwalan mengurangi waktu kerja tetapi tidak ramah pembaca layar.",
+      "Uji bersama pengguna terdampak dan sediakan jalur akses setara",
+      "Ajukan perbaikan aksesibilitas ke pengembang",
+      "Rekap masalah antarmuka",
+      "Jadikan kecepatan satu-satunya indikator",
+      "Keluarkan pengguna pembaca layar dari sistem",
+      "Teknologi informasi. Efisiensi tidak menghapus kebutuhan akses setara."
+    ],
+    [
+      "Proses pemulihan arsip belum pernah diuji meski pencadangan berjalan.",
+      "Jadwalkan uji pemulihan terisolasi bersama tim berwenang",
+      "Minta pengelola memverifikasi cadangan",
+      "Periksa laporan pencadangan",
+      "Anggap log sukses sebagai jaminan penuh",
+      "Timpa arsip aktif untuk mencoba pemulihan",
+      "Teknologi informasi. Laporan sukses belum membuktikan data bisa dipulihkan."
+    ],
+    [
+      "Kerabat calon meminta daftar kontak penerima layanan untuk kampanye.",
+      "Tolak, lindungi daftar dan laporkan permintaan sesuai prosedur",
+      "Tolak dengan alasan kerahasiaan",
+      "Konsultasikan permintaan dengan pengelola data",
+      "Berikan informasi tidak resmi tanpa mandat",
+      "Kirim daftar lengkap untuk kampanye",
+      "Profesionalisme. Data layanan hanya digunakan untuk tujuan berwenang."
+    ],
+    [
+      "Anda diminta memeriksa berkas mendesak saat sedang piket loket sendirian.",
+      "Koordinasikan pengganti resmi dan waktu pemeriksaan",
+      "Minta supervisor membagi beban",
+      "Jelaskan keterbatasan waktu kepada peminta",
+      "Tinggalkan pemohon tanpa penjelasan",
+      "Abaikan pemeriksaan dan langsung setujui",
+      "Profesionalisme. Pelayanan tidak boleh ditinggal tanpa cakupan."
+    ],
+    [
+      "Anda menemukan salah ketik nomor rekening sebelum dokumen disahkan.",
+      "Hentikan proses dan cocokkan ulang dengan bukti berwenang",
+      "Minta verifikator meninjau dokumen segera",
+      "Tandai kolom yang bermasalah",
+      "Tunda pembetulan sampai ada teguran",
+      "Sembunyikan kesalahan dari pemeriksa",
+      "Profesionalisme. Kesalahan tujuan pembayaran harus dicegah sebelum pengesahan."
+    ],
+    [
+      "Teman hendak meminjam perangkat kantor untuk toko pribadinya.",
+      "Tolak dan sarankan alternatif sewa pribadi",
+      "Jelaskan kewajiban menjaga inventaris",
+      "Minta arahan pengelola barang",
+      "Pinjamkan tanpa pencatatan",
+      "Laporkan barang masih di kantor meski dipinjamkan",
+      "Profesionalisme. Penolakan menjaga peruntukan sekaligus menawarkan jalan keluar."
+    ],
+    [
+      "Tugas baru menuntut kemampuan memimpin rapat konflik.",
+      "Latih simulasi mediasi dengan pendamping dan evaluasi",
+      "Amati fasilitator mahir lalu minta masukan",
+      "Baca bahan fasilitasi",
+      "Hindari semua latihan sebelum bertugas",
+      "Pimpin konflik dengan ancaman",
+      "Profesionalisme. Latihan terbimbing menguji keterampilan dalam tekanan."
+    ],
+    [
+      "Warga berusaha menyelipkan uang setelah permohonannya selesai.",
+      "Tolak, jelaskan tarif resmi dan ikuti mekanisme pelaporan",
+      "Kembalikan dengan penjelasan pelayanan",
+      "Panggil penanggung jawab untuk mendampingi",
+      "Simpan uang tersebut tanpa pencatatan",
+      "Minta tambahan agar layanan berikutnya cepat",
+      "Profesionalisme. Pelayanan selesai tetap tidak membenarkan imbalan pribadi."
+    ],
+    [
+      "Kesalahan entri sering muncul pada perpindahan data antarsif.",
+      "Uji standar serah terima dan pantau tingkat kesalahan",
+      "Terapkan pemeriksaan silang dengan persetujuan",
+      "Ingatkan petugas saat pengarahan",
+      "Pertahankan kebiasaan serah terima lisan saja",
+      "Hilangkan catatan kesalahan antarsif",
+      "Profesionalisme. Indikator kesalahan membantu menilai efektivitas perbaikan."
+    ],
+    [
+      "Anda menjadi juri dan menemukan kerabat dekat sebagai peserta.",
+      "Deklarasikan hubungan dan minta pengganti sesuai prosedur",
+      "Hentikan penilaian terkait sampai ketua memberi arahan",
+      "Tanyakan pedoman konflik kepentingan",
+      "Biarkan penilaian dipengaruhi kedekatan",
+      "Ubah skor agar orang pilihan menang",
+      "Profesionalisme. Pengalihan penilaian melindungi independensi dan kepercayaan."
+    ],
+    [
+      "Penanggung jawab meminta Anda menyiapkan draf, lalu pihak luar mendesak Anda mengesahkannya.",
+      "Jelaskan status draf dan fasilitasi pengesahan oleh pejabat sah",
+      "Tolak mengesahkan di luar tugas",
+      "Beri tahu penyusun jadwal bahwa draf siap",
+      "Beri kesan draf sudah final",
+      "Sahkan draf memakai identitas pimpinan",
+      "Profesionalisme. Mandat menyiapkan bahan berbeda dari mandat mengambil keputusan."
+    ],
+    [
+      "Selebaran berisi ajakan kekerasan ditemukan menjelang pertemuan warga.",
+      "Beritahu petugas berwenang dan koordinasikan keamanan pertemuan",
+      "Laporkan temuan kepada keamanan lokasi",
+      "Hubungi ketua panitia",
+      "Abaikan karena sumber tidak dikenal",
+      "Gandakan dan bagikan selebaran",
+      "Anti radikalisme. Pencegahan perlu melindungi peserta tanpa memperluas propaganda."
+    ],
+    [
+      "Rekan diancam dikucilkan jika menolak kegiatan ideologis di luar pekerjaan.",
+      "Dampingi rekan dan bantu melaporkan intimidasi dengan persetujuannya",
+      "Tawarkan pendampingan privat",
+      "Ingatkan tim tentang sifat sukarela kegiatan",
+      "Jauhi rekan karena tekanan kelompok",
+      "Ikut mengucilkannya",
+      "Anti radikalisme. Perlindungan sosial dan jalur resmi sama-sama penting."
+    ],
+    [
+      "Ada tuntutan melarang diskusi karena pandangan narasumber berbeda tetapi tetap damai.",
+      "Jaga ruang diskusi dengan aturan dialog aman dan setara",
+      "Minta penilaian berdasarkan isi dan perilaku nyata",
+      "Pelajari agenda diskusi",
+      "Tolak diskusi berdasarkan opini pribadi",
+      "Sebarkan tuduhan bahwa semua peserta berbahaya",
+      "Anti radikalisme. Perbedaan damai tidak identik dengan ancaman."
+    ],
+    [
+      "Diskusi kebijakan berubah menjadi hinaan identitas.",
+      "Hentikan hinaan dan kembalikan diskusi ke fakta dengan aturan setara",
+      "Ingatkan peserta tentang aturan diskusi",
+      "Usulkan jeda sementara",
+      "Balas dengan penghinaan",
+      "Dorong serangan terhadap pihak yang berbeda",
+      "Anti radikalisme. Menjaga batas perilaku memungkinkan perbedaan pendapat tetap sehat."
+    ],
+    [
+      "Pesan berantai meminta boikot layanan warga berdasarkan agama dengan mengatasnamakan instansi.",
+      "Konfirmasi melalui kanal resmi dan koordinasikan bantahan yang melindungi warga",
+      "Laporkan penyalahgunaan nama ke bagian komunikasi",
+      "Jangan teruskan pesan",
+      "Tanyakan lewat unggahan ulang pesan utuh",
+      "Ikuti boikot pelayanan",
+      "Anti radikalisme. Bantahan resmi melindungi akses setara dan kepercayaan publik."
+    ],
+    [
+      "Pihak luar mendesak pegawai magang mengumpulkan dokumen terbatas tanpa izin.",
+      "Lindungi pegawai dari tekanan dan hubungi penanggung jawab keamanan",
+      "Bantu pegawai melaporkan permintaan",
+      "Ingatkan pegawai agar tidak menyerahkan dokumen",
+      "Suruh pegawai menghadapi pihak luar sendirian",
+      "Minta pegawai menyerahkan dokumen",
+      "Anti radikalisme. Pendampingan mengurangi risiko eksploitasi dan membantu pelaporan."
+    ],
+    [
+      "Komunitas ingin memulihkan hubungan setelah konflik antarkelompok mereda.",
+      "Fasilitasi kegiatan bersama sukarela dengan jaminan aman bagi pihak terdampak",
+      "Ajak perwakilan menyusun dialog pemulihan",
+      "Bagikan pesan tentang perdamaian",
+      "Paksa semua bertemu tanpa mempertimbangkan risiko",
+      "Ajak satu kelompok melakukan pembalasan",
+      "Anti radikalisme. Pemulihan kepercayaan memerlukan partisipasi aman dan bertahap."
+    ]
+  ]
+}

@@ -65,3 +65,28 @@ foreach ([$alice,$bob] as $user) {
 }
 $board = $controller->ranking(Request::create('/ranking'))->getData();
 check($board['rank'] === 1 && $board['list']->total() === 2 && $board['list'][1]->position_no === 1, 'ranking seri dan satu entri per akun');
+
+$before = DB::table('attempts')->count();
+$custom = DB::table('packages')->insertGetId(['name'=>'Paket 02 · SKD 2026 Seri A','published'=>false]);
+$series = require database_path('migrations/2027_01_01_000002_import_skd_series_a.php');
+$series->up();
+check(DB::table('questions')->distinct()->count('prompt') === 660, '660 pertanyaan berbeda termasuk paket awal');
+check(DB::table('attempts')->count() === $before && DB::table('users')->count()===2, 'riwayat dan peserta tetap ada');
+check(!DB::table('packages')->find($custom)->published &&
+    !DB::table('questions')->where('package_id',$custom)->exists(), 'draf bernama sama tidak diubah');
+$ids = DB::table('packages')->where('published',true)->where('id','>',1)->pluck('id');
+check(count($ids)===5, 'lima paket baru aktif');
+foreach ($ids as $id) {
+    $items = Exam::questions($id);
+    $answers = [];
+    foreach ($items as $i=>$item) {
+        $points = $item['points'];
+        $answers[$i] = array_search(5, $points, true);
+        sort($points);
+        if ($points !== ($item['section'] === 'TKP' ? [1,2,3,4,5] : [0,0,0,0,5])) {
+            throw new RuntimeException('Bobot salah');
+        }
+    }
+    $grade = Exam::grade(['questions'=>$items, 'answers'=>$answers]);
+    check($grade['scores']===['TWK'=>150,'TIU'=>175,'TKP'=>225], "bobot dan skor paket ID $id");
+}

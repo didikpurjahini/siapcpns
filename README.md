@@ -79,3 +79,21 @@ Buka http://127.0.0.1:8000. Pengujian mandiri dengan `php tests/check.php` memer
 - Untuk TWK/TIU masukkan jawaban benar pertama. Untuk TKP urutkan dari 5 sampai 1. Sistem mengacak pilihan dan urutan soal per materi. File resources/soal hanya digunakan untuk inisialisasi database.
 - Ranking nasional mencakup peserta SiapCPNS, tanpa admin. Satu skor terbaik per akun per paket, termasuk percobaan ulang. Nilai sama mendapat peringkat sama, misalnya 1, 1, 3. Nama tampilan terlihat oleh peserta terdaftar. Ranking ini untuk latihan, bukan ranking resmi seleksi.
 - Ambang kebutuhan umum mengikuti [KepmenPANRB 674/2026](https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf). TWK 65, TIU 80, TKP 166. Tiap bagian harus memenuhi ambang masing-masing.
+
+## Bank soal SKD 2026 · Seri A
+
+Paket 02–06 memuat 550 latihan tambahan, terdiri dari 150 TWK, 175 TIU dan 225 TKP. Setiap paket berdurasi 100 menit dan terdiri dari 30 TWK, 35 TIU dan 45 TKP. Bersama paket awal tersedia 660 butir bawaan. Sebagian latihan memakai pola penalaran yang sama dengan konteks, kombinasi simbol atau angka berbeda.
+
+Ruang lingkup mengacu pada [KepmenPANRB 674 Tahun 2026, Lampiran I bagian F](https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf). [Ringkasan FR publik 2024](https://blog.analitica.id/fr-skd-cpns-terbaru/) digunakan sebagai inspirasi bentuk latihan, misalnya inti kalimat, kasus integritas, perbandingan, matriks simbol dan netralitas. Semua soal disusun untuk latihan mandiri. Bobot TKP merupakan penilaian latihan dan tidak mewakili kunci BKN.
+
+Untuk instalasi yang sudah berjalan, cadangkan database lalu jalankan dari direktori proyek dengan PHP CLI yang sama seperti instalasi.
+
+```bash
+git pull --ff-only origin main
+php artisan migrate --force
+php artisan view:clear
+```
+
+Perintah migrasi menambahkan paket aktif sekali melalui transaksi. Jika ada nama yang sama, impor menambahkan akhiran angka pada nama baru. Tidak ada akun, paket lama atau riwayat yang dihapus. Jangan menjalankan migrate:fresh. Jika ingin menarik paket, gunakan menu Admin untuk menonaktifkannya. Migrasi data ini sengaja tidak menyediakan rollback otomatis agar paket dengan riwayat tidak ikut terhapus.
+
+Berkas sumber ada di resources/soal/seri-a. Tiap baris soal berupa larik pertanyaan, lima pilihan menurut urutan nilai tertinggi ke terendah, lalu alasan jawaban. Setelah impor, gunakan admin untuk mengubah paket yang belum dikerjakan atau menyalin versi baru. Perubahan file JSON tidak otomatis memperbarui data yang sudah diimpor.

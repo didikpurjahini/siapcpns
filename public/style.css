@@ -95,3 +95,4 @@ nav.wrap{height:auto;padding:12px 0;flex-wrap:wrap}
 .menu{gap:14px;font-size:13px}
 .hero select{max-width:100%}
 }
+#prompt, .review-prompt {white-space:pre-line;line-height:1.65}

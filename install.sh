@@ -4,19 +4,12 @@ umask 027
 cd "$(dirname "${BASH_SOURCE[0]}")"
 APP=$(pwd -P)
 DOMAIN=siapcpns.tcinovasi.com
-WEB="$HOME/$DOMAIN"
+[[ $# == 0 || ( $# == 1 && $1 == --check ) ]] || { echo "bash install.sh [--check]" >&2; exit 1; }
 die() { printf '%s\n' "$*" >&2; exit 1; }
-[[ "$APP" == "$HOME/siapcpns-app" ]] || die "Simpan repo di $HOME/siapcpns-app, di luar folder publik."
-[[ ! -L "$WEB" ]] || die "Periksa folder domain. Tujuan berupa tautan simbolik."
-if [[ ! -d "$WEB" ]]; then mkdir -m 755 "$WEB"; fi
-assets=(.htaccess exam.js gedung.svg robots.txt style.css favicon.ico index.php)
-for file in "${assets[@]}"; do
-    [[ ! -L "$WEB/$file" ]] || die "Periksa tautan $WEB/$file."
-    if [[ -e "$WEB/$file" && ! -f .hosting-installed ]]; then
-        die "File $WEB/$file sudah ada. Cadangkan dan pindahkan file yang bentrok sebelum instalasi awal."
-    fi
-done
-[[ ! -e "$WEB/.env" && ! -e "$WEB/artisan" && ! -e "$WEB/.git" ]] || die "Pindahkan kode privat dari folder publik lebih dahulu."
+[[ "$APP" == "$(cd "$HOME" && pwd -P)/$DOMAIN" ]] || die "Jalankan installer dari $HOME/$DOMAIN."
+[[ -f .htaccess && -f public/index.php && -f artisan ]] || die "Pastikan semua file repo termasuk .htaccess sudah tersedia."
+[[ ! -L .env && ! -L public ]] || die "Periksa tautan .env atau public."
+command -v curl >/dev/null || die "curl diperlukan untuk mengecek akses HTTPS."
 if [[ -z "${PHP_BIN:-}" ]]; then
     for candidate in "$(command -v php || true)" /opt/cpanel/ea-php{84,83,82}/root/usr/bin/php /opt/alt/php{84,83,82}/usr/bin/php; do
         if [[ -x "$candidate" ]] && "$candidate" -r 'exit(PHP_VERSION_ID >= 80200 && extension_loaded("pdo_mysql") ? 0 : 1);'; then
@@ -29,6 +22,25 @@ fi
 "$PHP_BIN" -r 'if (PHP_VERSION_ID<80200 || !extension_loaded("pdo_mysql")) exit(1); echo "PHP ".PHP_VERSION.PHP_EOL;'
 COMPOSER_BIN=${COMPOSER_BIN:-$(command -v composer || true)}
 [[ -f "$COMPOSER_BIN" ]] || die "Siapkan Composer 2 atau atur COMPOSER_BIN ke lokasi composer.phar."
+# Confirm the real domain serves this checkout and enforces the project root rules.
+token=$("$PHP_BIN" -r 'echo bin2hex(random_bytes(16));')
+probe="skd-probe-$token.txt"
+trap 'rm -f -- "public/$probe"' EXIT
+printf '%s' "$token" > "public/$probe"
+chmod 644 "public/$probe"
+fetch() { curl -sS --connect-timeout 10 --max-time 25 "$@"; }
+[[ "$(fetch "https://$DOMAIN/$probe")" == "$token" ]] ||
+    die "Periksa SSL, document root $APP dan dukungan RewriteRule di .htaccess."
+rm -f -- "public/$probe"
+trap - EXIT
+for path in composer.json resources/soal/skd-check.txt; do
+    [[ "$(fetch -o /dev/null -w '%{http_code}' "https://$DOMAIN/$path?$token")" == 403 ]] ||
+        die "Akses $path belum diblokir dengan HTTP 403. Periksa .htaccess sebelum instalasi."
+done
+if [[ ${1:-} == --check ]]; then
+    echo "Pemeriksaan awal berhasil. Folder domain: $APP"
+    exit 0
+fi
 "$PHP_BIN" "$COMPOSER_BIN" install --no-dev --prefer-dist --no-interaction --optimize-autoloader
 "$PHP_BIN" "$COMPOSER_BIN" check-platform-reqs --no-dev
 chmod -R u+rwX storage bootstrap/cache
@@ -53,16 +65,4 @@ fi
 artisan config:cache
 artisan view:cache
 artisan route:cache
-# Keep all private code outside the document root. Publish the entry point last.
-touch .hosting-installed
-for file in "${assets[@]}"; do
-    tmp=$(mktemp "$WEB/.deploy.XXXXXXXX")
-    if [[ "$file" == index.php ]]; then
-        echo "<?php require dirname(__DIR__).'/siapcpns-app/public/index.php';" > "$tmp"
-    else
-        cp "public/$file" "$tmp"
-    fi
-    chmod 644 "$tmp"
-    mv -f "$tmp" "$WEB/$file"
-done
 echo "Instalasi selesai. Buka https://$DOMAIN/login"

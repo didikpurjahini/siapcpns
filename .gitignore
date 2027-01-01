@@ -23,4 +23,4 @@ Homestead.json
 Homestead.yaml
 Thumbs.db
 /database/*.sqlite*
-/.hosting-installed
+/public/skd-probe-*.txt

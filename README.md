@@ -2,37 +2,59 @@
 
 Simulasi SKD Laravel 12 dengan akun peserta, riwayat permanen, dashboard admin dan ranking per paket. Soal latihan mandiri, tanpa afiliasi dengan BKN.
 
-## Instalasi hosting cPanel
+## Instalasi satu folder di cPanel
 
-Target HTTPS [siapcpns.tcinovasi.com](https://siapcpns.tcinovasi.com/). Gunakan Apache atau LiteSpeed dengan mod_rewrite, SSL aktif, PHP web dan CLI 8.2+ beserta pdo_mysql, mbstring, fileinfo, XML, DOM dan ekstensi Laravel, Composer 2, Git serta Bash. Gunakan MySQL 8+ atau MariaDB dengan dukungan RANK() (disarankan 10.6+).
+Seluruh repo, vendor, storage dan .env berada di `/home/tcinovas/siapcpns.tcinovasi.com`. Gunakan folder itu sebagai document root untuk [siapcpns.tcinovasi.com](https://siapcpns.tcinovasi.com/). Aplikasi berjalan dari URL utama tanpa akhiran /public.
 
-1. Atur document root subdomain ke `$HOME/siapcpns.tcinovasi.com`. Jika akun hosting bernama tcinovas, lokasinya `/home/tcinovas/siapcpns.tcinovasi.com`. Simpan kode privat di `$HOME/siapcpns-app`. Jangan jadikan folder privat sebagai document root.
-2. Buat database kosong dan pengguna MySQL khusus melalui cPanel. Beri pengguna hak penuh hanya pada database tersebut. Catat nama lengkap termasuk awalan akun. Cadangkan isi lama folder domain sebelum memasang. Jika ada index.html bawaan yang mengambil alih halaman utama, pindahkan ke lokasi cadangan.
-3. Jalankan di Terminal cPanel.
+Gunakan Apache atau LiteSpeed yang menjalankan .htaccess, mod_rewrite dengan dukungan END dan Options, SSL aktif, curl, Bash, Git, Composer 2 serta PHP CLI dan web 8.2+ dengan pdo_mysql, mbstring, fileinfo, XML dan DOM. Gunakan MySQL 8+ atau MariaDB 10.6+. Pastikan DNS sudah mengarah ke hosting ini dan koneksi HTTPS ke domain bisa dilakukan dari terminal hosting.
+
+### Pemasangan baru
+
+1. Buat database kosong khusus aplikasi, tambahkan pengguna MySQL dengan hak penuh pada database itu. Catat nama lengkap termasuk awalan cPanel.
+2. Cadangkan isi domain lama di luar area web. Untuk folder domain kosong, jalankan di Terminal cPanel.
 
 ```bash
-cd "$HOME"
-git clone https://github.com/didikpurjahini/siapcpns.git siapcpns-app
-cd siapcpns-app
+cd /home/tcinovas/siapcpns.tcinovasi.com
+git clone https://github.com/didikpurjahini/siapcpns.git .
 bash install.sh
 ```
 
-Masukkan host, port, database, user dan sandi MySQL saat diminta. Lalu buat admin dengan email baru dan sandi minimal 12 karakter. Sandi disembunyikan. Jangan masukkan kredensial ke Git. Installer memeriksa berkas bentrok saat pemasangan awal, memasang dependensi, membuat .env privat dan kunci, memigrasikan database, menyiapkan satu paket 110 soal dan menyalin aset publik serta index.php ke folder domain. Jika instalasi terhenti, perbaiki kendala dan jalankan ulang. File .env yang sudah ada tidak ditimpa. Untuk kendala PHP CLI, sesuaikan path yang tersedia di hosting, misalnya
+Jika folder sudah ada isinya seperti `.well-known`, gunakan perintah berikut sebagai pengganti clone untuk folder yang belum menjadi repo. Git akan berhenti jika file lama bentrok. Jangan pakai checkout paksa. Cadangkan dahulu berkas bentrok lalu pindahkan dari folder web. Jika ada pengaturan handler PHP cPanel dalam .htaccess lama, pertahankan blok handler tersebut setelah aturan dari repo atau pilih ulang versi PHP melalui cPanel.
+
+```bash
+cd /home/tcinovas/siapcpns.tcinovasi.com
+git init
+git remote add origin https://github.com/didikpurjahini/siapcpns.git
+git fetch origin main
+git checkout -b main --track origin/main
+bash install.sh
+```
+
+3. Installer mengecek bahwa domain melayani file uji acak dari public dan memblokir akses langsung ke composer.json serta jalur bank soal dengan HTTP 403. Untuk memeriksa saja, gunakan `bash install.sh --check`. Jika gagal, periksa SSL, document root dan .htaccess. Jangan taruh kredensial di folder domain sebelum pemeriksaan berhasil. Pertahankan .htaccess saat memperbarui situs. Bila menambah aset statis, sesuaikan daftar aset di .htaccess.
+4. Masukkan host, port, nama database, nama pengguna dan sandi MySQL. Buat akun admin memakai email baru dan kata sandi minimal 12 karakter. Installer mengatur .env, menjalankan migrasi, mengisi paket pertama dan mengaktifkan cache Laravel. File .env yang sudah ada dipertahankan. Jangan masukkan kredensial ke Git.
+5. Buka /login untuk admin, /admin untuk kelola paket, /daftar untuk peserta dan /ranking untuk papan peringkat.
+
+Jika versi PHP CLI berbeda, gunakan path yang tersedia di hosting, misalnya
 
 ```bash
 PHP_BIN=/opt/cpanel/ea-php83/root/usr/bin/php COMPOSER_BIN="$HOME/composer.phar" bash install.sh
 ```
 
-4. Buka /login untuk admin, /admin untuk kelola paket, /daftar untuk peserta dan /ranking untuk papan peringkat. Periksa HTTPS dan uji dengan satu akun peserta.
-5. Untuk update, cadangkan database, .env dan file publik. Jalankan dari Terminal cPanel.
+### Pindah dari instalasi lama dengan dua folder
+
+Cadangkan database, .env, file yang diunggah dan isi lama domain. Pindahkan berkas publik lama yang bentrok, termasuk index.php dan .htaccess, ke cadangan di luar web. Ikuti langkah pengambilan repo di atas lalu jalankan `bash install.sh --check` terlebih dahulu. Setelah berhasil, salin .env lama dengan izin 600 ke direktori proyek baru agar APP_KEY dan koneksi database tetap sama. Pulihkan unggahan bila ada. Jalankan `bash install.sh` dan pastikan login serta riwayat masih berfungsi. Installer tidak menghapus instalasi lama.
+
+### Update
+
+Cadangkan database dan konfigurasi terlebih dahulu.
 
 ```bash
-cd "$HOME/siapcpns-app"
+cd /home/tcinovas/siapcpns.tcinovasi.com
 git pull --ff-only origin main
 bash install.sh
 ```
 
-Update mengganti aset aplikasi dan index.php publik. Jangan ubah aset langsung di folder domain. Bila memakai cron, jalankan `php "$HOME/siapcpns-app/artisan" skd:expire` tiap menit dengan PHP CLI yang sesuai untuk memproses ujian kedaluwarsa. Tanpa cron, pemrosesan dilakukan saat peserta kembali atau ranking dibuka.
+Cron opsional setiap menit dapat menjalankan `php /home/tcinovas/siapcpns.tcinovasi.com/artisan skd:expire`. Tanpa cron, ujian kedaluwarsa diproses saat peserta kembali atau ranking dibuka.
 
 ## Pengembangan lokal
 

@@ -10,19 +10,17 @@ class Exam
         'TKP' => ['Tes Karakteristik Pribadi', 45, 166],
     ];
 
-    public static function questions(): array
+    public static function questions(int $package): array
     {
         $questions = [];
         foreach (self::SECTIONS as $section => [, $count]) {
-            $lines = file(resource_path("soal/$section.txt"), FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES);
-            if (count($lines) !== $count) {
-                throw new \LogicException("Jumlah soal $section tidak sesuai.");
-            }
-            shuffle($lines);
-            foreach ($lines as $line) {
-                $fields = explode('|', $line);
-                $prompt = array_shift($fields);
-                $reason = array_pop($fields);
+            $rows = \Illuminate\Support\Facades\DB::table('questions')
+                ->where('package_id', $package)->where('section', $section)->get();
+            abort_unless($rows->count() === $count, 409, "Jumlah soal $section tidak sesuai.");
+            foreach ($rows->shuffle() as $row) {
+                $prompt = $row->prompt;
+                $reason = $row->reason;
+                $fields = json_decode($row->choices, true, 512, JSON_THROW_ON_ERROR);
                 if (count(array_unique($fields)) !== 5 || count($fields) !== 5) {
                     throw new \LogicException("Pilihan tidak valid: $prompt");
                 }

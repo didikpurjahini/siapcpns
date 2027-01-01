@@ -76,3 +76,22 @@ h2{font-size:19px}
 #numbers{grid-template-columns:repeat(6,1fr)}
 #numbers button{padding:10px 0}
 }
+.menu{gap:20px;flex-wrap:wrap}
+.menu .btn{padding:7px 14px}
+.stack{display:grid;gap:15px}
+.stack h2,.stack h3{margin:0}
+.narrow{max-width:480px;margin:6vh auto}
+.stack input:not([type=checkbox]),textarea,select{display:block;width:100%;margin-top:6px;padding:11px 13px;background:white;border:1px solid #cad6e9;border-radius:10px;font:inherit;color:#172c48}
+textarea{min-height:100px}
+.hero select{max-width:330px;margin:0 0 16px}
+.leader{display:grid;grid-template-columns:55px 1fr auto;gap:12px;padding:14px 6px;border-bottom:1px solid var(--line)}
+.error,.danger{background:#ffeded;color:#ae251d;margin-bottom:15px}
+.entry{margin-bottom:10px}
+.card,h2{overflow-wrap:anywhere}
+.entry a{flex-shrink:0}
+.pagination{display:flex;justify-content:space-between;list-style:none;padding:0}
+@media(max-width:700px){
+nav.wrap{height:auto;padding:12px 0;flex-wrap:wrap}
+.menu{gap:14px;font-size:13px}
+.hero select{max-width:100%}
+}

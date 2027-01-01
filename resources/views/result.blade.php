@@ -7,7 +7,7 @@
 <h1>{{ $total }} / 550</h1>
 <b>{{ $passed ? 'Semua ambang batas terpenuhi' : 'Belum memenuhi semua ambang batas' }}</b>
 <p>{{ count(array_filter($review, fn($q) => $q['choice'] !== null)) }} dari 110 soal dijawab · Kebutuhan umum</p>
-<a class="btn gold" href="{{ route('home') }}">Latihan lagi →</a></div></section>
+<a class="btn gold" href="{{ route('home') }}">Latihan lagi →</a> <a class="btn" href="/ranking?paket={{ $package }}">Ranking nasional</a></div></section>
 <h2>Skor per materi</h2>
 <div class="cards">
 @foreach(App\Exam::SECTIONS as $code => [$name,$count,$min])

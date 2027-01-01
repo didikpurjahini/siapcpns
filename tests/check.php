@@ -1,6 +1,8 @@
 <?php
 
 use App\Exam;
+use Illuminate\Support\Facades\DB;
+use App\Models\User;
 use App\Http\Controllers\ExamController;
 use Illuminate\Contracts\Console\Kernel;
 use Illuminate\Http\Request;
@@ -18,8 +20,21 @@ function check(bool $ok, string $name): void
 }
 
 $controller = new ExamController();
-$controller->start();
-$exam = session('exam');
+config(['database.default'=>'test','database.connections.test'=>['driver'=>'sqlite','database'=>':memory:','prefix'=>'']]);
+(require database_path('migrations/2027_01_01_000001_create_skd.php'))->up();
+$alice = User::create(['name'=>'A','email'=>'a@example.org','password'=>'sample-password']);
+$bob = User::create(['name'=>'B','email'=>'b@example.org','password'=>'sample-password']);
+auth()->login($alice);
+$start = Request::create('/mulai','POST',['package'=>1]);
+$controller->start($start);
+$controller->start($start);
+check(DB::table('attempts')->count()===1, 'satu ujian aktif');
+$exam = json_decode(DB::table('attempts')->value('state'),true);
+$save = Request::create('/jawaban','POST',['id'=>$exam['id'],'index'=>0,'choice'=>0,'flag'=>true]);
+auth()->login($bob);
+check($controller->save($save)->status()===409, 'isolasi akun');
+auth()->login($alice);
+check($controller->save($save)->status()===200, 'simpan jawaban');
 check(count(array_unique(array_column($exam['questions'], 'prompt'))) === 110, '110 soal unik');
 check(Exam::grade($exam)['total'] === 0, 'kosong');
 foreach ($exam['questions'] as $i => $q) {
@@ -40,6 +55,13 @@ check($result['scores'] === ['TWK'=>65, 'TIU'=>80, 'TKP'=>166] && $result['passe
 $exam['answers'][98] = null;
 check(!Exam::grade($exam)['passed'], 'TKP kurang satu');
 $exam['end'] = time()-1;
-session(['exam'=>$exam]);
-$response = $controller->save(Request::create('/jawaban', 'POST', ['id'=>$exam['id']]));
-check($response->status() === 409 && session('result.total') === 310 && !session()->has('exam'), 'batas waktu dan penolakan jawaban terlambat');
+DB::table('attempts')->update(['state'=>json_encode($exam),'deadline'=>$exam['end']]);
+$response = $controller->save($save);
+check($response->status() === 409 && DB::table('attempts')->value('total') === 310, 'batas waktu dan penolakan jawaban terlambat');
+foreach ([$alice,$bob] as $user) {
+    auth()->login($user);
+    $controller->start($start);
+    DB::table('attempts')->whereNull('finished')->update(['state'=>json_encode($exam),'deadline'=>time()-1]);
+}
+$board = $controller->ranking(Request::create('/ranking'))->getData();
+check($board['rank'] === 1 && $board['list']->total() === 2 && $board['list'][1]->position_no === 1, 'ranking seri dan satu entri per akun');

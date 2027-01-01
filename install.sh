@@ -65,6 +65,7 @@ fi
 chmod 600 .env
 artisan() { "$PHP_BIN" artisan "$@"; }
 artisan config:clear
+artisan package:discover
 "$PHP_BIN" scripts/check-host.php
 artisan migrate --force
 if ! "$PHP_BIN" scripts/check-host.php admin; then

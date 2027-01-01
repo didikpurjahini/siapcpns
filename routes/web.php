@@ -1,10 +1,16 @@
 <?php
 
-use App\Http\Controllers\{AccountController, AdminController, ExamController};
+use App\Http\Controllers\{AccountController, AdminController, ExamController, GoogleController};
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', [ExamController::class,'home'])->name('home');
 Route::middleware('guest')->group(function () {
+    Route::prefix('auth/google')->controller(GoogleController::class)->group(function () {
+        Route::get('/', 'start')->name('google.start')->middleware('throttle:15,1');
+        Route::get('/callback', 'callback')->middleware('throttle:20,1');
+        Route::get('/konfirmasi', 'confirm')->name('google.confirm');
+        Route::post('/konfirmasi', 'complete')->middleware('throttle:6,1');
+    });
     Route::view('/login','account',['register'=>false])->name('login');
     Route::view('/daftar','account',['register'=>true]);
     Route::post('/login',[AccountController::class,'login'])->middleware('throttle:8,1');

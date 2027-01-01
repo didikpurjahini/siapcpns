@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>@yield('title') • SiapCPNS</title>
-<link rel="stylesheet" href="{{ asset('style.css').'?v=3' }}">
+<link rel="stylesheet" href="{{ asset('style.css').'?v=4' }}">
 </head>
 <body>
 <header><nav class="wrap row">

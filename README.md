@@ -120,3 +120,33 @@ php artisan view:clear
 ```
 
 Migrasi membaca `resources/soal/seri-b/07.json` sampai `16.json`. Jika ditemukan soal ganda, seluruh transaksi impor Seri B dibatalkan dan pesan menunjukkan sumber konflik. Periksa ID terkait di bank soal sebelum mencoba lagi. Nama paket yang sudah dipakai mendapat akhiran angka pada paket baru. Gunakan dashboard admin untuk menonaktifkan paket tanpa menghapus riwayat ujian. Jalankan `php tests/check.php` dengan pdo_sqlite untuk menguji integrasi dalam database sementara.
+
+## Login Google untuk peserta dan admin
+
+Gunakan [Google Auth Platform](https://console.cloud.google.com/auth/clients) di proyek Google Cloud milik pengelola SiapCPNS. Konfigurasikan nama aplikasi, kontak dan audiens untuk peserta eksternal. Buat OAuth Client bertipe **Web application**. Daftarkan URI berikut di **Authorized redirect URIs** persis seperti tertulis, tanpa garis miring tambahan.
+
+```text
+https://siapcpns.tcinovasi.com/auth/google/callback
+```
+
+Pada hosting yang sudah terpasang, cadangkan database dan jalankan dari direktori utama proyek.
+
+```bash
+cd /home/tcinovas/siapcpns.tcinovasi.com
+git pull --ff-only origin main
+bash install.sh
+```
+
+Edit .env melalui File Manager cPanel dengan opsi tampilan berkas tersembunyi. Perbarui nilai yang ada atau tambahkan bila belum ada. Ganti dua contoh terakhir dengan kredensial klien web. Jangan simpan rahasia ke Git, log atau chat.
+
+```dotenv
+APP_URL=https://siapcpns.tcinovasi.com
+GOOGLE_CLIENT_ID=ID_KLIEN_WEB
+GOOGLE_CLIENT_SECRET=RAHASIA_KLIEN_WEB
+```
+
+Jalankan `php artisan config:cache` dengan PHP CLI yang sama dengan installer. Jika memakai instalasi manual melalui Composer, jalankan juga `php artisan package:discover`, `php artisan migrate --force`, `php artisan route:cache` dan `php artisan view:cache`. Jika salah satu kredensial kosong, tombol Google disembunyikan. Untuk localhost gunakan APP_URL lokal dan daftarkan URI callback yang sesuai di klien pengembangan.
+
+Buka /login atau /daftar. Akun baru hanya perlu memilih nama tampilan untuk ranking. Akun lama dengan alamat sama harus memasukkan kata sandi **SiapCPNS** satu kali untuk menyetujui penautan. Akun lama tetap dapat memakai kata sandi. Hanya akun peserta yang dibuat melalui pendaftaran Google. Peran admin yang sudah ada dipertahankan. Aplikasi hanya meminta openid dan email. ID akun Google dipakai untuk login berikutnya. Token akses tidak disimpan di database.
+
+Gunakan `php tests/google.php` dengan pdo_sqlite untuk menguji respons OAuth simulasi. Untuk pengujian langsung, gunakan akun Google dan kredensial aplikasi milik pengelola. Jika muncul redirect_uri_mismatch, cocokkan APP_URL, protokol HTTPS, host dan jalur callback dengan konfigurasi klien Google.
